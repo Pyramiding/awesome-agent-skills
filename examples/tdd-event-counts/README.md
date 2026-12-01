@@ -12,6 +12,14 @@
 | 2 | `evt-2 / closed` | `evt-1 / closed` |
 | 3 | `evt-3 / opened` | `evt-2 / closed` |
 
+## 可复制的任务提示
+
+```text
+用 tdd 在临时目录从空实现开始编写 count_events_by_kind(events)。
+采用 examples/tdd-event-counts/test_event_counts.py 中的两组输入。先加按 kind 计数的测试，再加重复 event_id 只计首条的测试。
+每轮先看到测试失败，再补上对应实现。保留两次断言差异和最终的 unittest 结果。
+```
+
 ## 实际结果
 
 | 行为 | 实现前的实际断言 | 修改后 |

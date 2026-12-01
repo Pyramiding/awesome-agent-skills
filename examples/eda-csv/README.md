@@ -14,6 +14,14 @@
 | node-b | train | v1 | NA |
 | node-a | test | v1 | 148 |
 
+## 可复制的任务提示
+
+```text
+用 exploratory-data-analysis 检查 examples/eda-csv/latency.csv。
+把 NA 和空白视为缺失，按 split 汇总 latency_ms 的缺失数，并检查同一个 device_id 是否横跨训练集和测试集。
+报告扫描行数、缺失数和重叠设备数，并对照分析前后的文件 SHA-256。
+```
+
 ## 实际结果
 
 | 检查 | 输出 |

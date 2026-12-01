@@ -27,13 +27,13 @@
 
 ## 短实测
 
-三个小案例记录了 2026-12-01 的运行环境、样例输入、实际产出和复跑命令。案例里的 Skill 链接固定到当时读取的版本。
+三个小案例记录了 2026-12-01 的运行环境、样例输入、实际产出和复跑命令。每篇还附一段可复制给 Agent 的任务提示。案例里的 Skill 链接固定到当时读取的版本。
 
-| 案例 | 实跑结果 |
-| --- | --- |
-| [TDD 事件计数与去重](examples/tdd-event-counts/README.md) | 依次观察到未计数、重复计数两种失败，修复后两条测试通过。 |
-| [CSV 缺失与集合重叠检查](examples/eda-csv/README.md) | 扫描 6 行，检出 2 个缺失值和 1 台跨训练集与测试集的设备。 |
-| [PDF 跨页订单提取](examples/pdf-table/README.md) | 从两页取回 3 条记录，合计 67.30 美元。 |
+| 案例 | 运行条件 | 实跑结果 |
+| --- | --- | --- |
+| [TDD 事件计数与去重](examples/tdd-event-counts/README.md) | Python 标准库 `unittest` | 依次观察到未计数、重复计数两种失败，修复后两条测试通过。 |
+| [CSV 缺失与集合重叠检查](examples/eda-csv/README.md) | Python 标准库与上游 EDA 脚本 | 扫描 6 行，检出 2 个缺失值和 1 台跨训练集与测试集的设备。 |
+| [PDF 跨页订单提取](examples/pdf-table/README.md) | Python、ReportLab 和 pdfplumber。渲染核对使用 Poppler。 | 从两页取回 3 条记录，合计 67.30 美元。 |
 
 ## 选装一个 Skill
 
