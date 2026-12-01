@@ -1,10 +1,10 @@
 # Agent Skills 与 Prompt 实践
 
-一份面向开发者的中文手册。按任务查找 Agent Skill，复制 Prompt 练习，或用仓库里的样例复现一次完整流程。
+一份中文 Agent Skill 与 Prompt 实践手册。按任务查找 Skill，复制 Prompt 练习，或跟着样例复现一次完整流程。
 
 | 入口 | 内容 |
 | --- | --- |
-| [Agent Skills 清单](#目录) | 来自 30 个 GitHub 仓库的 134 个 Skill，覆盖 19 个主题。 |
+| [Agent Skills 清单](#目录) | 来自 60 个 GitHub 仓库的 253 个 Skill，覆盖 38 个主题，包括开发、创作、办公、教学和专业应用。 |
 | [Prompt 实践](prompts/README.md) | 12 个练习，覆盖软件工程、数据与大模型、写作与研究，并附通用模板。 |
 | [Codex 与 Claude 多轮对话](prompts/workflows.md) | 分轮澄清需求、定位缺陷、核对回答依据和交接工作。 |
 | [官方与社区案例](prompts/resources/README.md) | 78 个资料入口，涵盖 ChatGPT、Codex、Claude、Gemini、千问、DeepSeek 及开发者社区。 |
@@ -13,7 +13,7 @@
 
 Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。清单中的 Skill 名称链接到上游 `SKILL.md`，安装量链接到对应的统计页。
 
-清单中的安装量采集于 **2026-12-01**。各分类按累计安装量从高到低排列，K 表示千，M 表示百万。132 个 Skill 的安装量达到 1K，另收录 LangChain 的构建与评测入口。 [skills.sh](https://skills.sh/)
+安装量为 **2026-12-01** 查阅时的公开统计。各分类按已查到的累计安装量从高到低排列，K 表示千，M 表示百万，`—` 表示本次未取得可以核实的数字。 [skills.sh](https://skills.sh/)
 
 ## 目录
 
@@ -23,6 +23,12 @@ Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务�
 - [安全与依赖审计](#安全与依赖审计) · [大模型应用与智能体](#大模型应用与智能体) · [机器学习与模型训练](#机器学习与模型训练) · [模型推理与部署](#模型推理与部署)
 - [数据工程与科研](#数据工程与科研) · [文档与知识管理](#文档与知识管理) · [办公协作与浏览器自动化](#办公协作与浏览器自动化) · [客户支持与知识库](#客户支持与知识库)
 - [内容营销与增长](#内容营销与增长) · [图像与音视频制作](#图像与音视频制作) · [游戏开发](#游戏开发)
+
+- [文档写作与编辑](#文档写作与编辑) · [视频策划与剪辑](#视频策划与剪辑) · [品牌设计与图像创作](#品牌设计与图像创作) · [界面原型与设计系统](#界面原型与设计系统)
+- [演示与专业出版](#演示与专业出版) · [配乐与音频后期](#配乐与音频后期) · [三维建模与角色动画](#三维建模与角色动画) · [小说创作与互动叙事](#小说创作与互动叙事)
+- [翻译与内容发布](#翻译与内容发布) · [电子表格与数据报告](#电子表格与数据报告) · [项目协调与产品运营](#项目协调与产品运营) · [人力资源与招聘](#人力资源与招聘)
+- [销售与客户关系](#销售与客户关系) · [财务与经营分析](#财务与经营分析) · [电商运营与商品管理](#电商运营与商品管理) · [课堂教学与学习评估](#课堂教学与学习评估)
+- [科研方法与实验设计](#科研方法与实验设计) · [地理信息与地图制图](#地理信息与地图制图) · [参数化建模与数字制造](#参数化建模与数字制造)
 
 ## 按任务选 Skill
 
@@ -284,3 +290,217 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | --- | --- | --- | ---: |
 | [godot-gdscript-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md) | `wshobson/agents` | 用 Godot 4 和 GDScript 组织场景、信号、状态机与游戏逻辑。 | [19.3K](https://skills.sh/wshobson/agents/godot-gdscript-patterns) |
 | [unity-ecs-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md) | `wshobson/agents` | 利用 Unity ECS、Jobs 和 Burst 组织大量实体的更新逻辑。 | [12.9K](https://skills.sh/wshobson/agents/unity-ecs-patterns) |
+
+## 文档写作与编辑
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [internal-comms](https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md) | `anthropics/skills` | 按模板起草团队动态、项目更新、FAQ 和其他组织沟通文稿。 | [91.5K](https://skills.sh/anthropics/skills/internal-comms) |
+| [gws-docs](https://github.com/googleworkspace/cli/blob/main/skills/gws-docs/SKILL.md) | `googleworkspace/cli` | 通过 Google Workspace CLI 读取、新建或批量编辑 Google Docs 文档。 | [62.0K](https://skills.sh/googleworkspace/cli/gws-docs) |
+| [humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md) | `op7418/Humanizer-zh` | 在保留事实、语气和论证边界的前提下，润色中文草稿中的套话与冗余。 | [61.3K](https://skills.sh/op7418/humanizer-zh/humanizer-zh) |
+| [baoyu-format-markdown](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-format-markdown/SKILL.md) | `JimLiu/baoyu-skills` | 整理文章摘要、标题层级、列表与代码块，另存排版后的 Markdown。 | [28.9K](https://skills.sh/jimliu/baoyu-skills/baoyu-format-markdown) |
+| [humanizer](https://github.com/blader/humanizer/blob/main/SKILL.md) | `blader/humanizer` | 编辑英文草稿，清理空泛赞美、重复和机械句式，同时保留原意。 | [15.2K](https://skills.sh/blader/humanizer/humanizer) |
+| [documentation](https://github.com/anthropics/knowledge-work-plugins/blob/main/engineering/skills/documentation/SKILL.md) | `anthropics/knowledge-work-plugins` | 起草或更新 README、API 文档、入门指南和操作手册。 | [11.0K](https://skills.sh/anthropics/knowledge-work-plugins/documentation) |
+| [document-to-action-items](https://github.com/NousResearch/hermes-agent/blob/main/skills/productivity/document-to-action-items/SKILL.md) | `NousResearch/hermes-agent` | 从文档提取任务、截止时间与待履行的约定，保留可回查的出处。 | [191](https://skills.sh/nousresearch/hermes-agent/document-to-action-items) |
+
+## 视频策划与剪辑
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [baoyu-youtube-transcript](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-youtube-transcript/SKILL.md) | `JimLiu/baoyu-skills` | 按 YouTube 视频链接提取字幕和封面，整理多语言文本与章节。 | [23.6K](https://skills.sh/jimliu/baoyu-skills/baoyu-youtube-transcript) |
+| [video-use](https://github.com/browser-use/video-use/blob/main/SKILL.md) | `browser-use/video-use` | 通过对话订立剪辑方案并处理转写、裁切、叠加动画与字幕。 | [7.4K](https://skills.sh/browser-use/video-use/video-use) |
+| [short-editing](https://github.com/Melvynx/video-agent-skills/blob/main/skills/short-editing/SKILL.md) | `Melvynx/video-agent-skills` | 把一段原始录制剪成短片，处理静音、字幕和竖屏安全区。 | [3.2K](https://skills.sh/melvynx/video-agent-skills/short-editing) |
+| [scenario-seedance-storyboard](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-storyboard/SKILL.md) | `scenario-labs/skills` | 为 Seedance 写带时间码的分镜和角色动作安排，检查跨镜头的动作连续性。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-seedance-storyboard) |
+| [scenario-video-color-grade](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-color-grade/SKILL.md) | `scenario-labs/skills` | 为现有素材做确定性的调色与校正，对照前后效果并导出 LUT。 | [924](https://skills.sh/scenario-labs/skills/scenario-video-color-grade) |
+| [analyze-video-editing](https://github.com/gitethanwoo/video-editing/blob/main/skills/analyze-video-editing/SKILL.md) | `gitethanwoo/video-editing` | 把镜头、台词、音乐和剪辑节奏整理成可按时间码复核的分析。 | [385](https://skills.sh/gitethanwoo/video-editing/analyze-video-editing) |
+| [manim-video](https://github.com/browser-use/video-use/blob/main/skills/manim-video/SKILL.md) | `browser-use/video-use` | 用 Manim 编排讲解动画的叙事、场景和过渡，适合数学与科普视频。 | [256](https://skills.sh/browser-use/video-use/manim-video) |
+| [video-interaction-mapper](https://github.com/figma/mcp-server-guide/blob/main/workflow-skills/video-interaction-mapper/SKILL.md) | `figma/mcp-server-guide` | 把界面录屏拆成关键步骤，在 Figma 中生成带注释的交互故事板。 | [59](https://skills.sh/figma/mcp-server-guide/video-interaction-mapper) |
+
+## 品牌设计与图像创作
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [baoyu-infographic](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-infographic/SKILL.md) | `JimLiu/baoyu-skills` | 按内容信息层级选择布局和风格，将要点整理成信息图。 | [34.1K](https://skills.sh/jimliu/baoyu-skills/baoyu-infographic) |
+| [baoyu-cover-image](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md) | `JimLiu/baoyu-skills` | 为文章制作封面，自选配色、画面风格、文字和画幅。 | [33.1K](https://skills.sh/jimliu/baoyu-skills/baoyu-cover-image) |
+| [baoyu-article-illustrator](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md) | `JimLiu/baoyu-skills` | 分析文章结构，找出适合插图的位置并生成风格统一的配图。 | [32.9K](https://skills.sh/jimliu/baoyu-skills/baoyu-article-illustrator) |
+| [baoyu-xhs-images](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md) | `JimLiu/baoyu-skills` | 把一篇稿件拆成多张信息卡，生成适合小红书等平台的图文素材。 | [32.3K](https://skills.sh/jimliu/baoyu-skills/baoyu-xhs-images) |
+| [scenario-image-editing](https://github.com/scenario-labs/skills/blob/main/skills/scenario-image-editing/SKILL.md) | `scenario-labs/skills` | 对图像做扩图、重构裁切、调色、分层和去背景。 | [1.4K](https://skills.sh/scenario-labs/skills/scenario-image-editing) |
+| [scenario-brand-kit](https://github.com/scenario-labs/skills/blob/main/skills/scenario-brand-kit/SKILL.md) | `scenario-labs/skills` | 整理品牌标识、配色和字体，校对多个变体及其应用。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-brand-kit) |
+| [scenario-product-shots](https://github.com/scenario-labs/skills/blob/main/skills/scenario-product-shots/SKILL.md) | `scenario-labs/skills` | 根据产品原图设计白底图或场景图，复核包装与标签细节。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-product-shots) |
+| [canva-resize-for-social-media](https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-resize-for-social-media/SKILL.md) | `canva-sdks/canva-skills` | 从同一 Canva 设计派生适合不同社交平台和版位的可编辑尺寸。 | [451](https://skills.sh/canva-sdks/canva-skills/canva-resize-for-social-media) |
+| [scenario-comic-creator](https://github.com/scenario-labs/skills/blob/main/skills/scenario-comic-creator/SKILL.md) | `scenario-labs/skills` | 从故事大纲、角色设定和分格逐步制作漫画，逐页审阅后导出。 | [440](https://skills.sh/scenario-labs/skills/scenario-comic-creator) |
+| [canva-brand-check](https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-brand-check/SKILL.md) | `canva-sdks/canva-skills` | 把 Canva 成稿与品牌套件对照，检查颜色、字体、标识和语气的一致性。 | [347](https://skills.sh/canva-sdks/canva-skills/canva-brand-check) |
+| [canva-create-flyer](https://github.com/canva-sdks/canva-skills/blob/main/plugins/canva/skills/canva-create-flyer/SKILL.md) | `canva-sdks/canva-skills` | 根据文案和素材制作可编辑的活动传单，按纸张尺寸和方向检查印刷版式。 | [12](https://skills.sh/canva-sdks/canva-skills) |
+
+## 界面原型与设计系统
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [impeccable](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/SKILL.md) | `pbakaus/impeccable` | 审阅并迭代现有网页的排版、色彩、交互和响应式布局。 | [450.0K](https://skills.sh/pbakaus/impeccable/impeccable) |
+| [accessibility](https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md) | `addyosmani/web-quality-skills` | 按 WCAG 2.2 审查网页的键盘操作、焦点顺序、颜色对比和读屏体验。 | [76.4K](https://skills.sh/addyosmani/web-quality-skills/accessibility) |
+| [design-md](https://github.com/google-labs-code/stitch-skills/blob/main/plugins/stitch-utilities/skills/design-md/SKILL.md) | `google-labs-code/stitch-skills` | 从 Stitch 项目整理设计系统，把排版、配色和布局规则写入 DESIGN.md。 | [68.5K](https://skills.sh/google-labs-code/stitch-skills/design-md) |
+| [figma-use](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use/SKILL.md) | `figma/mcp-server-guide` | 通过 Figma MCP 检查和编辑画布中的布局、图层、变量与组件。 | [10.7K](https://skills.sh/figma/mcp-server-guide/figma-use) |
+| [figma-generate-design](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-design/SKILL.md) | `figma/mcp-server-guide` | 复用已发布的组件、变量和样式，在 Figma 中新建或更新完整页面。 | [7.0K](https://skills.sh/figma/mcp-server-guide/figma-generate-design) |
+| [figma-generate-library](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-library/SKILL.md) | `figma/mcp-server-guide` | 创建 Figma 组件库，建立颜色与间距变量、组件变体和令牌绑定。 | [5.1K](https://skills.sh/figma/mcp-server-guide/figma-generate-library) |
+| [figma-design-to-code](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md) | `figma/mcp-server-guide` | 读取 Figma 设计上下文，利用项目的组件和设计令牌实现选中的界面。 | [3.5K](https://skills.sh/figma/mcp-server-guide/figma-design-to-code) |
+| [figma-generate-diagram](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-diagram/SKILL.md) | `figma/mcp-server-guide` | 把流程、架构或序列关系制作成 FigJam 可编辑的图表。 | [2.5K](https://skills.sh/figma/mcp-server-guide/figma-generate-diagram) |
+| [figma-use-motion](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-motion/SKILL.md) | `figma/mcp-server-guide` | 给 Figma 图层添加缓动和关键帧，检查时间线上的动画效果。 | [1.8K](https://skills.sh/figma/mcp-server-guide/figma-use-motion) |
+
+## 演示与专业出版
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [gws-slides](https://github.com/googleworkspace/cli/blob/main/skills/gws-slides/SKILL.md) | `googleworkspace/cli` | 通过 Google Workspace CLI 新建或读取幻灯片，批量编辑页面内容与版式。 | [44.8K](https://skills.sh/googleworkspace/cli/gws-slides) |
+| [baoyu-slide-deck](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-slide-deck/SKILL.md) | `JimLiu/baoyu-skills` | 编排演示大纲和视觉风格，再逐页生成幻灯片图像。 | [32.3K](https://skills.sh/jimliu/baoyu-skills/baoyu-slide-deck) |
+| [md-to-office](https://github.com/claude-office-skills/skills/blob/main/md-to-office/SKILL.md) | `claude-office-skills/skills` | 用 Pandoc 把 Markdown 转成 Word、PowerPoint 或 PDF，并套用指定模板。 | [4.6K](https://skills.sh/claude-office-skills/skills/md-to-office) |
+| [typst-paper](https://github.com/bahayonghang/academic-writing-skills/blob/main/academic-writing-skills/typst-paper/SKILL.md) | `bahayonghang/academic-writing-skills` | 检查 Typst 论文的编译、投稿版式与参考文献，协助中英文润色。 | [1.7K](https://skills.sh/bahayonghang/academic-writing-skills/typst-paper) |
+| [review-presentation](https://github.com/pamelafox/presentation-skills/blob/main/skills/review-presentation/SKILL.md) | `pamelafox/presentation-skills` | 逐页核对演示文稿中的事实、示例和技术表述。 | [216](https://skills.sh/pamelafox/presentation-skills/review-presentation) |
+| [make-revealjs-presentation](https://github.com/pamelafox/presentation-skills/blob/main/skills/make-revealjs-presentation/SKILL.md) | `pamelafox/presentation-skills` | 按内容提纲和模板制作基于 Reveal.js 的网页演示。 | [181](https://skills.sh/pamelafox/presentation-skills/make-revealjs-presentation) |
+| [outline-slides](https://github.com/pamelafox/presentation-skills/blob/main/skills/outline-slides/SKILL.md) | `pamelafox/presentation-skills` | 读取已有幻灯片图片，按页生成编号提纲和一句话摘要。 | [163](https://skills.sh/pamelafox/presentation-skills/outline-slides) |
+| [book-converter](https://github.com/bmad-labs/skills/blob/main/skills/book-converter/SKILL.md) | `bmad-labs/skills` | 用 Pandoc 从 EPUB 提取文本，逐章整理 Markdown 的段落、标题和目录。 | [151](https://skills.sh/bmad-labs/skills/book-converter) |
+
+## 配乐与音频后期
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [music](https://github.com/elevenlabs/skills/blob/main/music/SKILL.md) | `elevenlabs/skills` | 根据时长、曲风和段落编排生成音乐或背景配乐。 | [18.5K](https://skills.sh/elevenlabs/skills/music) |
+| [voice-isolator](https://github.com/elevenlabs/skills/blob/main/voice-isolator/SKILL.md) | `elevenlabs/skills` | 从混有环境声或音乐的录音提取人声，给后续剪辑和转写准备素材。 | [13.1K](https://skills.sh/elevenlabs/skills/voice-isolator) |
+| [dubbing](https://github.com/elevenlabs/skills/blob/main/dubbing/SKILL.md) | `elevenlabs/skills` | 为音频或视频制作多语言配音，逐段校订原文、译文和时间轴。 | [10.1K](https://skills.sh/elevenlabs/skills/dubbing) |
+| [scenario-seedance-music-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-music-video/SKILL.md) | `scenario-labs/skills` | 把歌曲拆成按节拍同步的镜头和歌词段落，再合成为音乐视频。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-seedance-music-video) |
+
+## 三维建模与角色动画
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [scenario-3d](https://github.com/scenario-labs/skills/blob/main/skills/scenario-3d/SKILL.md) | `scenario-labs/skills` | 从文本或图像生成三维网格，调整材质和拓扑并导出 GLB 或 FBX。 | [1.5K](https://skills.sh/scenario-labs/skills/scenario-3d) |
+| [scenario-textures](https://github.com/scenario-labs/skills/blob/main/skills/scenario-textures/SKILL.md) | `scenario-labs/skills` | 生成无缝可平铺的 PBR 纹理，并按目标引擎检查尺寸。 | [1.4K](https://skills.sh/scenario-labs/skills/scenario-textures) |
+| [scenario-skyboxes](https://github.com/scenario-labs/skills/blob/main/skills/scenario-skyboxes/SKILL.md) | `scenario-labs/skills` | 制作 360 度全景图和天空盒，检查接缝后导出引擎素材。 | [1.3K](https://skills.sh/scenario-labs/skills/scenario-skyboxes) |
+| [blender-modeler](https://github.com/arjun988/blender-skills/blob/main/.claude/skills/blender-modeler/SKILL.md) | `arjun988/blender-skills` | 在 Blender 里搭建模型轮廓，组织集合并用修改器执行非破坏性网格编辑。 | [1.2K](https://skills.sh/arjun988/blender-skills/blender-modeler) |
+| [scenario-blender](https://github.com/scenario-labs/skills/blob/main/skills/scenario-blender/SKILL.md) | `scenario-labs/skills` | 通过 Scenario 的本地 Blender 扩展读取当前场景，并为场景生成或放入素材。 | [991](https://skills.sh/scenario-labs/skills/scenario-blender) |
+| [scenario-video-to-motion](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-to-motion/SKILL.md) | `scenario-labs/skills` | 从视频提取动作，将动作导出或应用到绑定骨骼的角色。 | [839](https://skills.sh/scenario-labs/skills/scenario-video-to-motion) |
+
+## 小说创作与互动叙事
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [story-init](https://github.com/danjdewhurst/story-skills/blob/main/skills/story-init/SKILL.md) | `danjdewhurst/story-skills` | 用 Markdown 搭建小说设定、人物档案、情节和章节进度，便于长期维护。 | [1.1K](https://skills.sh/danjdewhurst/story-skills/story-init) |
+| [chapter-writing](https://github.com/danjdewhurst/story-skills/blob/main/skills/chapter-writing/SKILL.md) | `danjdewhurst/story-skills` | 结合人物和情节资料先列章节提纲，再写正文并更新情节记录。 | [1.1K](https://skills.sh/danjdewhurst/story-skills/chapter-writing) |
+| [revision-continuity](https://github.com/danjdewhurst/story-skills/blob/main/skills/revision-continuity/SKILL.md) | `danjdewhurst/story-skills` | 检查修订稿中的人物状态、时间线、伏笔和场景衔接是否一致。 | [1.1K](https://skills.sh/danjdewhurst/story-skills/revision-continuity) |
+| [premise-workshop](https://github.com/danjdewhurst/story-skills/blob/main/skills/premise-workshop/SKILL.md) | `danjdewhurst/story-skills` | 把零散的灵感扩展成一句故事梗概，比较主角、冲突和篇幅选择。 | [558](https://skills.sh/danjdewhurst/story-skills/premise-workshop) |
+| [interactive-fiction](https://github.com/danjdewhurst/story-skills/blob/main/skills/interactive-fiction/SKILL.md) | `danjdewhurst/story-skills` | 设计互动小说的选项和分支，检查路线是否可达、合流后状态是否一致。 | [518](https://skills.sh/danjdewhurst/story-skills/interactive-fiction) |
+| [submission](https://github.com/danjdewhurst/story-skills/blob/main/skills/submission/SKILL.md) | `danjdewhurst/story-skills` | 为完稿准备投稿信、梗概和稿件文件，并用清单记录投稿准备情况。 | [514](https://skills.sh/danjdewhurst/story-skills/submission) |
+
+## 翻译与内容发布
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [baoyu-post-to-wechat](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-post-to-wechat/SKILL.md) | `JimLiu/baoyu-skills` | 经已配置的微信公众号 API 或浏览器流程准备和发布文章或图片内容。 | [35.3K](https://skills.sh/jimliu/baoyu-skills/baoyu-post-to-wechat) |
+| [baoyu-markdown-to-html](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-markdown-to-html/SKILL.md) | `JimLiu/baoyu-skills` | 把 Markdown 转成适合公众号排版的 HTML，保留代码高亮、脚注与图表。 | [33.1K](https://skills.sh/jimliu/baoyu-skills/baoyu-markdown-to-html) |
+| [baoyu-translate](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-translate/SKILL.md) | `JimLiu/baoyu-skills` | 按目标语言和受众翻译稿件，处理术语、风格与多轮校订。 | [26.5K](https://skills.sh/jimliu/baoyu-skills/baoyu-translate) |
+| [baoyu-post-to-weibo](https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-post-to-weibo/SKILL.md) | `JimLiu/baoyu-skills` | 经已登录的浏览器发布文字、图片、视频或微博头条文章。 | [22.3K](https://skills.sh/jimliu/baoyu-skills/baoyu-post-to-weibo) |
+| [localize](https://github.com/ghaida/intent/blob/main/skills/localize/SKILL.md) | `ghaida/intent` | 检查界面的阅读方向、日期格式、图标含义和文本长度，按目标地区调整设计。 | [2.8K](https://skills.sh/ghaida/intent/localize) |
+
+## 电子表格与数据报告
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [lark-sheets](https://github.com/larksuite/cli/blob/main/skills/lark-sheets/SKILL.md) | `larksuite/cli` | 通过飞书 CLI 编辑电子表格数据、公式、透视表和图表，导入或导出 Excel 与 CSV。 | [501.5K](https://skills.sh/larksuite/cli/lark-sheets) |
+| [data-visualization](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/data-visualization/SKILL.md) | `anthropics/knowledge-work-plugins` | 按数据关系选择图表，用 Python 制作静态或交互式图形。 | [15.8K](https://skills.sh/anthropics/knowledge-work-plugins/data-visualization) |
+| [build-dashboard](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/build-dashboard/SKILL.md) | `anthropics/knowledge-work-plugins` | 把指标、筛选器和图表组合成可在浏览器打开的交互式仪表盘。 | [10.0K](https://skills.sh/anthropics/knowledge-work-plugins/build-dashboard) |
+| [validate-data](https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/validate-data/SKILL.md) | `anthropics/knowledge-work-plugins` | 交付报表前复核计算、汇总口径和支持结论的证据。 | [4.2K](https://skills.sh/anthropics/knowledge-work-plugins/validate-data) |
+| [audit-xls](https://github.com/anthropics/financial-services/blob/main/plugins/agent-plugins/statement-auditor/skills/audit-xls/SKILL.md) | `anthropics/financial-services` | 审查 Excel 选区、工作表或整个模型，定位公式错误、硬编码和勾稽差异。 | [2.5K](https://skills.sh/anthropics/financial-services/audit-xls) |
+| [google-sheets](https://github.com/openai/plugins/blob/main/plugins/google-drive/skills/google-sheets/SKILL.md) | `openai/plugins` | 在已连接的 Google 电子表格中按范围读取或编辑数据、公式与图表。 | — |
+
+## 项目协调与产品运营
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [task-management](https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/task-management/SKILL.md) | `anthropics/knowledge-work-plugins` | 用共享的 `TASKS.md` 记录待办、完成情况和承诺事项。 | [7.6K](https://skills.sh/anthropics/knowledge-work-plugins/task-management) |
+| [user-research](https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/user-research/SKILL.md) | `anthropics/knowledge-work-plugins` | 规划用户访谈、问卷或可用性测试，明确要回答的研究问题。 | [4.4K](https://skills.sh/anthropics/knowledge-work-plugins/user-research) |
+| [process-optimization](https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-optimization/SKILL.md) | `anthropics/knowledge-work-plugins` | 梳理流程步骤、等待时间和交接点，找出导致延误的环节。 | [3.5K](https://skills.sh/anthropics/knowledge-work-plugins/process-optimization) |
+| [sprint-planning](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/sprint-planning/SKILL.md) | `anthropics/knowledge-work-plugins` | 结合团队容量和工作依赖确定迭代范围与目标。 | [3.4K](https://skills.sh/anthropics/knowledge-work-plugins/sprint-planning) |
+| [status-report](https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/status-report/SKILL.md) | `anthropics/knowledge-work-plugins` | 汇总项目进展、指标、风险与待决策事项，生成周期报告。 | [3.4K](https://skills.sh/anthropics/knowledge-work-plugins/status-report) |
+| [roadmap-update](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/roadmap-update/SKILL.md) | `anthropics/knowledge-work-plugins` | 根据优先级和依赖关系的变化更新产品路线图。 | [3.4K](https://skills.sh/anthropics/knowledge-work-plugins/roadmap-update) |
+| [synthesize-research](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/synthesize-research/SKILL.md) | `anthropics/knowledge-work-plugins` | 汇总访谈、问卷和反馈，按频次与影响归纳发现。 | [3.3K](https://skills.sh/anthropics/knowledge-work-plugins/synthesize-research) |
+| [capacity-plan](https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/capacity-plan/SKILL.md) | `anthropics/knowledge-work-plugins` | 对比团队可用工时与项目工作量，找出超负荷的环节和可调整的优先级。 | [3.1K](https://skills.sh/anthropics/knowledge-work-plugins/capacity-plan) |
+| [notion-meeting-intelligence](https://github.com/openai/plugins/blob/main/plugins/notion/skills/notion-meeting-intelligence/SKILL.md) | `openai/plugins` | 从 Notion 项目资料准备会议议程、预读材料和待决策事项。 | [15](https://skills.sh/openai/plugins/notion-meeting-intelligence) |
+
+## 人力资源与招聘
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [interview-prep](https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/interview-prep/SKILL.md) | `anthropics/knowledge-work-plugins` | 按岗位能力设计结构化面试问题与评分表。 | [4.0K](https://skills.sh/anthropics/knowledge-work-plugins/interview-prep) |
+| [performance-review](https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/performance-review/SKILL.md) | `anthropics/knowledge-work-plugins` | 整理自评、主管评语和绩效校准所需的行为证据。 | [3.6K](https://skills.sh/anthropics/knowledge-work-plugins/performance-review) |
+| [recruiting-pipeline](https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/recruiting-pipeline/SKILL.md) | `anthropics/knowledge-work-plugins` | 跟踪招聘各阶段的候选人数、转化和阻塞情况。 | [3.2K](https://skills.sh/anthropics/knowledge-work-plugins/recruiting-pipeline) |
+| [org-planning](https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/org-planning/SKILL.md) | `anthropics/knowledge-work-plugins` | 按工作目标和现有团队结构梳理编制、汇报关系与岗位需求。 | [3.1K](https://skills.sh/anthropics/knowledge-work-plugins/org-planning) |
+| [onboarding](https://github.com/anthropics/knowledge-work-plugins/blob/main/human-resources/skills/onboarding/SKILL.md) | `anthropics/knowledge-work-plugins` | 生成入职准备清单、首周安排和 30、60、90 天目标。 | [3.0K](https://skills.sh/anthropics/knowledge-work-plugins/onboarding) |
+
+## 销售与客户关系
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [competitive-intelligence](https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/competitive-intelligence/SKILL.md) | `anthropics/knowledge-work-plugins` | 汇总竞品差异、销售记录中出现的竞品，以及赢单或失单原因。 | [4.9K](https://skills.sh/anthropics/knowledge-work-plugins/competitive-intelligence) |
+| [account-research](https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/account-research/SKILL.md) | `anthropics/knowledge-work-plugins` | 结合公开企业资料与已授权的 CRM 信息，整理潜在客户概况。 | [3.7K](https://skills.sh/anthropics/knowledge-work-plugins/account-research) |
+| [call-prep](https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md) | `anthropics/knowledge-work-plugins` | 根据历史沟通、参会人和商机阶段准备会议提问与简报。 | [3.3K](https://skills.sh/anthropics/knowledge-work-plugins/call-prep) |
+| [pipeline-review](https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/pipeline-review/SKILL.md) | `anthropics/knowledge-work-plugins` | 按阶段检查销售漏斗的转化率、停留时间与风险商机。 | [3.0K](https://skills.sh/anthropics/knowledge-work-plugins/pipeline-review) |
+
+## 财务与经营分析
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [financial-statements](https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/financial-statements/SKILL.md) | `anthropics/knowledge-work-plugins` | 汇总利润表、资产负债表和现金流量表，对比不同期间的变化。 | [5.0K](https://skills.sh/anthropics/knowledge-work-plugins/financial-statements) |
+| [reconciliation](https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/reconciliation/SKILL.md) | `anthropics/knowledge-work-plugins` | 核对总账、明细账或银行流水，标出待处理的差额。 | [3.9K](https://skills.sh/anthropics/knowledge-work-plugins/reconciliation) |
+| [variance-analysis](https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/variance-analysis/SKILL.md) | `anthropics/knowledge-work-plugins` | 拆解预算与实际差异，用瀑布图和文字说明主要变动因素。 | [3.7K](https://skills.sh/anthropics/knowledge-work-plugins/variance-analysis) |
+| [close-management](https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/close-management/SKILL.md) | `anthropics/knowledge-work-plugins` | 编排月结事项和依赖关系，跟踪进度及阻塞。 | [3.3K](https://skills.sh/anthropics/knowledge-work-plugins/close-management) |
+
+## 电商运营与商品管理
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [cross-border-ecommerce](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/cross-border-ecommerce/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 对比目标市场、履约方式和本地支付需求，列出分阶段拓展方案。 | [63.3K](https://skills.sh/nexscope-ai/ecommerce-skills/cross-border-ecommerce) |
+| [product-description-generator](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/product-description-generator/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 根据商品规格为不同平台起草标题、卖点、详情和搜索关键词。 | [1.9K](https://skills.sh/nexscope-ai/ecommerce-skills/product-description-generator) |
+| [ecommerce-growth-strategy](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/ecommerce-growth-strategy/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 结合获客成本、客单价和复购情况，确定增长优先级和阶段计划。 | [1.8K](https://skills.sh/nexscope-ai/ecommerce-skills/ecommerce-growth-strategy) |
+| [etsy-seo](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/etsy-seo/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 检查 Etsy 商品标题、标签和描述，给出搜索词和优化建议。 | [1.7K](https://skills.sh/nexscope-ai/ecommerce-skills/etsy-seo) |
+| [product-review-analysis](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/product-review-analysis/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 从商品评价汇总常见问题、好评主题和改进需求。 | [1.6K](https://skills.sh/nexscope-ai/ecommerce-skills/product-review-analysis) |
+| [ecommerce-returns-management](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/ecommerce-returns-management/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 分析退货原因和逆向物流流程，找出可改进的环节。 | [1.4K](https://skills.sh/nexscope-ai/ecommerce-skills/ecommerce-returns-management) |
+| [shopify-inventory-management](https://github.com/nexscope-ai/eCommerce-Skills/blob/main/shopify-inventory-management/SKILL.md) | `nexscope-ai/eCommerce-Skills` | 规划 Shopify 多仓库存、调拨、补货预警和安全库存。 | [1.3K](https://skills.sh/nexscope-ai/ecommerce-skills/shopify-inventory-management) |
+
+## 课堂教学与学习评估
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [k12-lesson-differentiation](https://github.com/anthropics/k12-teacher-skills/blob/main/plugin/skills/k12-lesson-differentiation/SKILL.md) | `anthropics/k12-teacher-skills` | 把现有教案改编为分层材料，让不同水平的学生学习相同的核心内容。 | [246](https://skills.sh/anthropics/k12-teacher-skills/k12-lesson-differentiation) |
+| [k12-lesson-plan-creation](https://github.com/anthropics/k12-teacher-skills/blob/main/plugin/skills/k12-lesson-plan-creation/SKILL.md) | `anthropics/k12-teacher-skills` | 按年级、学科和适用课程标准编写教案、学生材料和课堂观察模板。 | [225](https://skills.sh/anthropics/k12-teacher-skills/k12-lesson-plan-creation) |
+| [k12-check-for-understanding](https://github.com/anthropics/k12-teacher-skills/blob/main/plugin/skills/k12-check-for-understanding/SKILL.md) | `anthropics/k12-teacher-skills` | 围绕数学常见误区设计短测，结合学生作答整理后续教学建议。 | [144](https://skills.sh/anthropics/k12-teacher-skills/k12-check-for-understanding) |
+| [k12-lesson-prep](https://github.com/anthropics/k12-teacher-skills/blob/main/plugin/skills/k12-lesson-prep/SKILL.md) | `anthropics/k12-teacher-skills` | 逐步推演现有教案的关键课堂任务，整理供教师使用的备课笔记。 | [141](https://skills.sh/anthropics/k12-teacher-skills/k12-lesson-prep) |
+
+## 科研方法与实验设计
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [scientific-critical-thinking](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-critical-thinking/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 评估研究结论的证据质量，检查研究设计、混杂因素和可复现性。 | [2.8K](https://skills.sh/k-dense-ai/scientific-agent-skills/scientific-critical-thinking) |
+| [peer-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 按研究方法、统计、结果解释和报告完整性审阅论文或研究稿。 | [2.6K](https://skills.sh/k-dense-ai/scientific-agent-skills/peer-review) |
+| [statsmodels](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statsmodels/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 用 Python 做回归、假设检验和时间序列分析，并检查统计模型的诊断结果。 | [2.5K](https://skills.sh/k-dense-ai/scientific-agent-skills/statsmodels) |
+| [hypothesis-generation](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/hypothesis-generation/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 从已有观察提出可证伪的假设，写出预测结果和验证思路。 | [2.5K](https://skills.sh/k-dense-ai/scientific-agent-skills/hypothesis-generation) |
+| [experimental-design](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/experimental-design/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 在收集数据前选择实验设计，安排随机化、区组和独立重复，明确对照条件。 | [1.8K](https://skills.sh/k-dense-ai/scientific-agent-skills/experimental-design) |
+| [statistical-power](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-power/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 按效应量、设计和检验目标估算统计功效与所需样本量。 | [1.7K](https://skills.sh/k-dense-ai/scientific-agent-skills/statistical-power) |
+
+## 地理信息与地图制图
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [geomaster](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geomaster/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 选择矢量、栅格、遥感或地形分析流程，并核对坐标系与输入来源。 | [2.3K](https://skills.sh/k-dense-ai/scientific-agent-skills/geomaster) |
+| [geopandas](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 读取地理矢量文件，用空间连接、裁剪和坐标变换处理地理数据。 | [2.3K](https://skills.sh/k-dense-ai/scientific-agent-skills/geopandas) |
+| [maplibre-tile-sources](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-tile-sources/SKILL.md) | `maplibre/maplibre-agent-skills` | 根据数据规模、更新频率和底图选择 GeoJSON、矢量瓦片或栅格瓦片。 | [1.3K](https://skills.sh/maplibre/maplibre-agent-skills/maplibre-tile-sources) |
+| [maplibre-pmtiles-patterns](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-pmtiles-patterns/SKILL.md) | `maplibre/maplibre-agent-skills` | 把地图瓦片打包为 PMTiles，并配置从静态存储按需加载。 | [920](https://skills.sh/maplibre/maplibre-agent-skills/maplibre-pmtiles-patterns) |
+| [maplibre-cartography](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md) | `maplibre/maplibre-agent-skills` | 设计 MapLibre 地图的标注、道路、标记和底图样式，改善阅读层次。 | [696](https://skills.sh/maplibre/maplibre-agent-skills/maplibre-cartography) |
+| [build-with-arcgis-maplibre](https://github.com/Esri/esri-developer-agent-skills/blob/main/skills/build-with-arcgis-maplibre/SKILL.md) | `Esri/esri-developer-agent-skills` | 在 MapLibre Web 地图中加载 ArcGIS 底图、矢量瓦片和要素图层。 | [19](https://skills.sh/esri/esri-developer-agent-skills/build-with-arcgis-maplibre) |
+
+## 参数化建模与数字制造
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [openscad](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/openscad/SKILL.md) | `mitsuhiko/agent-stuff` | 用 OpenSCAD 编写可调尺寸的模型，检查多角度预览并导出 STL。 | [1.3K](https://skills.sh/mitsuhiko/agent-stuff/openscad) |
+| [parametric-3d-printing](https://github.com/flowful-ai/cad-skill/blob/main/SKILL.md) | `flowful-ai/cad-skill` | 用 CadQuery 为外壳、支架等普通零件建模，检查预览和打印尺寸，再导出 STL。 | [375](https://skills.sh/flowful-ai/cad-skill/parametric-3d-printing) |
+| [print3d](https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/SKILL.md) | `earthtojake/text-to-cad` | 用 OrcaSlicer 将 STL、3MF 或 OBJ 切片为 G-code，按打印机型号准备输出文件。 | [342](https://skills.sh/earthtojake/text-to-cad/print3d) |
+| [schematic-analyzer](https://github.com/Seeed-Studio/ai-skills/blob/main/skills/schematic-analyzer/SKILL.md) | `Seeed-Studio/ai-skills` | 阅读 KiCad 或 OrCAD/Allegro 原理图，梳理元件、网络和电路模块。 | — |
