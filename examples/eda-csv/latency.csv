@@ -1,0 +1,7 @@
+device_id,split,batch,latency_ms
+node-a,train,v1,120
+node-b,train,v1,NA
+node-c,train,v2,111
+node-a,test,v1,148
+node-d,test,v2,160
+node-e,test,v2,
