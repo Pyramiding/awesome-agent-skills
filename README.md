@@ -1,15 +1,29 @@
 # Awesome Agent Skills 中文精选
 
-从 **28 个 GitHub 仓库**精选 **122 个 Agent Skill**，覆盖 **16 个主题**。Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。点击技能名可直接查看上游 `SKILL.md`。
+从 **30 个 GitHub 仓库**精选 **134 个 Agent Skill**，覆盖 **19 个主题**。Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。点击技能名可直接查看上游 `SKILL.md`。
 
-**核验日期 2026-12-01。** 各表按 [skills.sh](https://skills.sh/) 页面显示的累计安装量排列，K 表示千，M 表示百万。120 个技能达到 1K 安装量，另收录 LangChain 新版的构建与评测入口。
+**核验日期 2026-12-01。** 各表按 [skills.sh](https://skills.sh/) 页面显示的累计安装量排列，K 表示千，M 表示百万。132 个技能达到 1K 安装量，另收录 LangChain 新版的构建与评测入口。
 
 ## 目录
 
+- [按任务选 Skill](#按任务选-skill) · [选装一个 Skill](#选装一个-skill)
 - [产品需求与系统设计](#产品需求与系统设计) · [编码协作与代码审查](#编码协作与代码审查) · [测试与调试](#测试与调试) · [前端与移动开发](#前端与移动开发)
 - [界面与视觉设计](#界面与视觉设计) · [系统编程与语言](#系统编程与语言) · [后端开发与数据库](#后端开发与数据库) · [云运维与部署](#云运维与部署)
-- [安全与依赖审计](#安全与依赖审计) · [大模型应用与智能体](#大模型应用与智能体) · [机器学习与模型训练](#机器学习与模型训练) · [数据工程与科研](#数据工程与科研)
-- [文档与知识管理](#文档与知识管理) · [办公协作与浏览器自动化](#办公协作与浏览器自动化) · [内容营销与增长](#内容营销与增长) · [图像与音视频制作](#图像与音视频制作)
+- [安全与依赖审计](#安全与依赖审计) · [大模型应用与智能体](#大模型应用与智能体) · [机器学习与模型训练](#机器学习与模型训练) · [模型推理与部署](#模型推理与部署)
+- [数据工程与科研](#数据工程与科研) · [文档与知识管理](#文档与知识管理) · [办公协作与浏览器自动化](#办公协作与浏览器自动化) · [客户支持与知识库](#客户支持与知识库)
+- [内容营销与增长](#内容营销与增长) · [图像与音视频制作](#图像与音视频制作) · [游戏开发](#游戏开发)
+
+## 按任务选 Skill
+
+| 想完成的任务 | 可以搭配的 Skill | 可以从这个小任务开始 |
+| --- | --- | --- |
+| 把功能想法变成开发计划 | `grill-with-docs` → `writing-plans` → `tdd` | 为团队权限功能明确角色、边界和验收行为，再写第一个测试。 |
+| 修复 Web 页面回归 | `systematic-debugging` → `playwright-cli` | 复现登录后跳转失败，保存浏览器轨迹并验证修复。 |
+| 给服务补上 CI 与监控 | `github-actions-templates` → `grafana-dashboards` | 配置提交后的构建和测试，做一张展示请求量、错误率和延迟的监控图。 |
+| 做一套文档问答 | `rag-implementation` → `langchain-eval-engineering` | 用一小组标注了来源的问答检查检索命中与回答引用。 |
+| 部署自己的模型 | `hf-mem` → `llama-cpp` 或 `serving-llms-vllm` | 先估算显存，再按本地试用或并发服务的需求选运行时，测量首词延迟和吞吐。 |
+| 把数据整理成汇报 | `exploratory-data-analysis` → `xlsx` → `pptx` | 从订单样例里找出变化明显的指标，整理成数据表和一页复盘。 |
+| 处理常见客服问题 | `ticket-triage` → `draft-response` → `kb-article` | 给工单定优先级并拟回复，确认解决步骤后再写成可复用的知识库文章。 |
 
 ## 选装一个 Skill
 
@@ -113,7 +127,9 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [wrangler](https://github.com/cloudflare/skills/blob/main/skills/wrangler/SKILL.md) | `cloudflare/skills` | 用 Wrangler 配置、调试和部署 Cloudflare Workers 及其资源绑定。 | [163.0K](https://skills.sh/cloudflare/skills/wrangler) |
 | [workers-best-practices](https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md) | `cloudflare/skills` | 检查 Workers 的运行时限制、配置和可观测性，改善生产部署。 | [160.2K](https://skills.sh/cloudflare/skills/workers-best-practices) |
 | [durable-objects](https://github.com/cloudflare/skills/blob/main/skills/durable-objects/SKILL.md) | `cloudflare/skills` | 在 Cloudflare Workers 中实现持久状态、协调并发与 WebSocket 会话。 | [142.1K](https://skills.sh/cloudflare/skills/durable-objects) |
+| [github-actions-templates](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md) | `wshobson/agents` | 为 GitHub Actions 编写自动测试、构建和部署流程，复用常见 CI/CD 模板。 | [18.8K](https://skills.sh/wshobson/agents/github-actions-templates) |
 | [terraform-module-library](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md) | `wshobson/agents` | 构建可复用的 Terraform 模块，为不同环境统一输入、输出和验证。 | [16.5K](https://skills.sh/wshobson/agents/terraform-module-library) |
+| [grafana-dashboards](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md) | `wshobson/agents` | 把服务延迟、错误率和资源用量组织成 Grafana 监控仪表盘。 | [14.1K](https://skills.sh/wshobson/agents/grafana-dashboards) |
 | [docker-patterns](https://github.com/affaan-m/ECC/blob/main/skills/docker-patterns/SKILL.md) | `affaan-m/ECC` | 为本地开发和部署组织 Docker 镜像、Compose 服务、网络和数据卷。 | [9.3K](https://skills.sh/affaan-m/ecc/docker-patterns) |
 
 ## 安全与依赖审计
@@ -156,6 +172,16 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [trl-training](https://github.com/huggingface/skills/blob/main/skills/trl-training/SKILL.md) | `huggingface/skills` | 用 Hugging Face TRL 配置和运行语言模型微调，检查训练产物。 | [1.2K](https://skills.sh/huggingface/skills/trl-training) |
 | [hf-mem](https://github.com/huggingface/skills/blob/main/skills/hf-mem/SKILL.md) | `huggingface/skills` | 在下载模型前估算权重、KV 缓存和运行开销所需的显存。 | [1.1K](https://skills.sh/huggingface/skills/hf-mem) |
 
+## 模型推理与部署
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [transformers-js](https://github.com/huggingface/skills/blob/main/skills/transformers-js/SKILL.md) | `huggingface/skills` | 用 JavaScript 或 TypeScript 在浏览器和 Node.js 里运行文本、视觉和音频模型。 | [2.4K](https://skills.sh/huggingface/skills/transformers-js) |
+| [serving-llms-vllm](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/12-inference-serving/vllm/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 vLLM 提供并发 LLM 推理 API，调整批处理、显存占用与吞吐。 | [1.3K](https://skills.sh/orchestra-research/ai-research-skills/serving-llms-vllm) |
+| [huggingface-spaces](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/SKILL.md) | `huggingface/skills` | 打包、部署和调试 Hugging Face Spaces 上的 Gradio、Docker 或静态应用。 | [1.3K](https://skills.sh/huggingface/skills/huggingface-spaces) |
+| [llama-cpp](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/12-inference-serving/llama-cpp/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 在 CPU、Apple Silicon 或消费级 GPU 上运行 GGUF 模型，适合单机与边缘推理。 | [1.2K](https://skills.sh/orchestra-research/ai-research-skills/llama-cpp) |
+| [tensorrt-llm](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/12-inference-serving/tensorrt-llm/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 NVIDIA TensorRT-LLM 优化 GPU 推理，处理量化、批处理和多卡部署。 | [1.2K](https://skills.sh/orchestra-research/ai-research-skills/tensorrt-llm) |
+
 ## 数据工程与科研
 
 | Skill | 来源 | 简介 | 安装量 |
@@ -196,6 +222,14 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [gws-calendar](https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar/SKILL.md) | `googleworkspace/cli` | 查阅 Google 日历日程和忙闲信息，管理会议活动。 | [65.8K](https://skills.sh/googleworkspace/cli/gws-calendar) |
 | [gws-sheets](https://github.com/googleworkspace/cli/blob/main/skills/gws-sheets/SKILL.md) | `googleworkspace/cli` | 读取和写入 Google Sheets 的表格范围，适合脚本化表格工作。 | [63.6K](https://skills.sh/googleworkspace/cli/gws-sheets) |
 
+## 客户支持与知识库
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [ticket-triage](https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/ticket-triage/SKILL.md) | `anthropics/knowledge-work-plugins` | 按影响和紧急程度为客服工单分类、定优先级并建议转给哪个团队。 | [3.2K](https://skills.sh/anthropics/knowledge-work-plugins/ticket-triage) |
+| [kb-article](https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/kb-article/SKILL.md) | `anthropics/knowledge-work-plugins` | 把已经解决的问题整理成知识库文章，写清症状、解决步骤和如何确认恢复。 | [3.1K](https://skills.sh/anthropics/knowledge-work-plugins/kb-article) |
+| [draft-response](https://github.com/anthropics/knowledge-work-plugins/blob/main/customer-support/skills/draft-response/SKILL.md) | `anthropics/knowledge-work-plugins` | 根据客户问题、服务状态和受众拟一份可审核的回复。 | [3.0K](https://skills.sh/anthropics/knowledge-work-plugins/draft-response) |
+
 ## 内容营销与增长
 
 | Skill | 来源 | 简介 | 安装量 |
@@ -222,3 +256,10 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [sound-effects](https://github.com/elevenlabs/skills/blob/main/sound-effects/SKILL.md) | `elevenlabs/skills` | 根据文本描述生成音效，补充视频、游戏或音频制作的素材。 | [20.0K](https://skills.sh/elevenlabs/skills/sound-effects) |
 | [speech-to-text](https://github.com/elevenlabs/skills/blob/main/speech-to-text/SKILL.md) | `elevenlabs/skills` | 把音视频语音转成带时间戳的文本，便于转写、搜索与制作字幕。 | [18.9K](https://skills.sh/elevenlabs/skills/speech-to-text) |
 | [generate-image](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/generate-image/SKILL.md) | `K-Dense-AI/scientific-agent-skills` | 经 OpenRouter 调用图像模型生成或编辑图片，适合准备插图与创意素材。 | [2.3K](https://skills.sh/k-dense-ai/scientific-agent-skills/generate-image) |
+
+## 游戏开发
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [godot-gdscript-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md) | `wshobson/agents` | 用 Godot 4 和 GDScript 组织场景、信号、状态机与游戏逻辑。 | [19.3K](https://skills.sh/wshobson/agents/godot-gdscript-patterns) |
+| [unity-ecs-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md) | `wshobson/agents` | 用 Unity ECS、Jobs 和 Burst 设计大量实体的更新逻辑，适合有性能要求的游戏场景。 | [12.9K](https://skills.sh/wshobson/agents/unity-ecs-patterns) |
