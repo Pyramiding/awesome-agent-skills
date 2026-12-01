@@ -6,6 +6,14 @@
 
 每行是一条模拟设备的请求延迟观测。`device_id` 是虚构的设备编号，`split` 是训练或测试集合，`batch` 是采集批次，`latency_ms` 是毫秒数。样例同时包含空白、`NA` 和跨集合重复的设备。 [输入 CSV](latency.csv)
 
+下表节选第 1、2、4 条记录。`NA` 表示缺失，`node-a` 在训练集和测试集中各出现一次。
+
+| `device_id` | `split` | `batch` | `latency_ms` |
+| --- | --- | --- | ---: |
+| node-a | train | v1 | 120 |
+| node-b | train | v1 | NA |
+| node-a | test | v1 | 148 |
+
 ## 实际结果
 
 | 检查 | 输出 |
