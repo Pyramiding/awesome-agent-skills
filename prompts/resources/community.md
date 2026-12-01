@@ -1,47 +1,47 @@
 # GitHub 与社区 Prompt 实践
 
-核验于 2026-12-01。条目链接到原项目、课程讲义或作者首发页面。库和指南适合查找结构，作者复盘适合观察多轮对话，评估工具适合记录版本之间的差异。
+链接核验日期为 2026-12-01。资源指向项目仓库、课程讲义或作者发布的案例。想找提示词写法，可以从资源库和指南入手。想看多轮协作，可以读作者的对话记录和复盘。想比较改写前后的效果，可以直接查评估案例。
 
 ## GitHub 资源库
 
-| 资源 | 类型 | 可以学什么 |
+| 资源 | 类型 | 练习建议 |
 | --- | --- | --- |
-| [prompts.chat](https://github.com/f/prompts.chat) | 社区投稿库 | 从公开投稿找写作、解释和整理等任务的起点。选一条后补齐自己的输入和验收条件，再看示例是否适合当前模型。 |
-| [DAIR.AI Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 开源指南与笔记本 | 按技术查找示例和原论文，也可沿 RAG、上下文组织和 Agent 主题往下读。跑旧笔记本前核对依赖和 API。 |
-| [Awesome GitHub Copilot](https://github.com/github/awesome-copilot) | GitHub 维护的社区库 | 查看贡献者怎样把重复任务写成可复用的指令、Agent 或 Skill。关注任务输入、输出约定及工具依赖，移植时核对当前客户端格式。 |
-| [12-Factor Agents · Own your prompts](https://github.com/humanlayer/12-factor-agents/blob/main/content/factor-02-own-your-prompts.md) | 开源工程实践 | 看作者如何把任务指令和输出约定放在应用可管理的位置。适合给已有 Agent 的提示词加版本记录，把多轮消息和预期行为绑到同一个测试上。 |
+| [prompts.chat](https://github.com/f/prompts.chat) | 社区投稿库 | 选一条写作、解释或整理任务的提示词，补上自己的输入和验收条件，再用目标模型测试。 |
+| [DAIR.AI Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 开源指南与 Notebook | 按技术查找示例和原论文，也可顺着 RAG、上下文组织或 Agent 主题继续阅读。运行早期示例前，先核对依赖和 API。 |
+| [Awesome GitHub Copilot](https://github.com/github/awesome-copilot) | GitHub 维护的社区库 | 查看如何把重复任务写成指令、Agent 或 Skill。选定示例后，核对所需输入、输出、工具依赖和目标客户端的文件格式。 |
+| [12-Factor Agents · Own your prompts](https://github.com/humanlayer/12-factor-agents/blob/main/content/factor-02-own-your-prompts.md) | 开源工程实践 | 参考作者的做法管理任务指令和输出约定。可为已有提示词保留版本记录，并把多轮消息和预期行为写进同一组测试。 |
 
 ## Codex、Claude Code 与其他编程 Agent
 
-| 资源 | 类型 | 可以学什么 |
+| 资源 | 类型 | 练习建议 |
 | --- | --- | --- |
-| [Matt Pocock · Real-world feature build with Claude Code](https://www.aihero.dev/real-world-feature-build-with-claude-code) | 作者实战讲解 | 观察怎样先通过追问补齐需求，再拆成可检查的工作项，并用 QA 反馈推动下一轮。移植时按团队习惯选择工单和验证工具。 |
-| [AI Engineer · Matt Pocock 的现场工作流](https://www.youtube.com/watch?v=-QFHIoCo-Ko) | 原始演讲录像 | 对照长演示中的需求对话、实现与验证节奏。可先选其中一个阶段，记录人在哪一步提供决策、Agent 在哪一步提交证据。 |
-| [Simon Willison · GIF 工具的对话注解](https://simonwillison.net/guides/agentic-engineering-patterns/gif-optimization/) | 作者案例 | 看一个可运行工具如何从初始要求发展到后续调整。练习时挑一个小需求，为每一轮写明保留的行为和新增的验收点。 |
-| [Simon Willison · Codex 桌面端对话记录](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/) | 2026 年 11 月作者实测 | 读制作对比视频的初始请求、修改时长的后续指令，以及作者导出的对话。可借鉴尺寸、标签、时长等验收项，模型表现仅代表文中的任务。 |
-| [Peter Steinberger · Shipping at Inference-Speed](https://steipete.me/posts/2025/shipping-at-inference-speed) | 作者 Codex 复盘 | 阅读作者怎样提供问题上下文、在同一工作目录组织任务并查看改动。这是个人流程，权限和并行策略应按项目调整。 |
-| [HumanLayer · Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) | 团队经验 | 对照长期适用的仓库说明和某项任务才要读取的参考资料。可以把一段冗长说明拆成入口与专门文档，再核对初始会话能否找到关键检查命令。 |
-| [MartinFowler.com · Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) | 技术文章 | 系统对照当前对话、长驻项目指令、按需技能和隔离上下文。文中的客户端功能按发表时理解，实际配置以官方文档为准。 |
-| [Cursor · Best practices for coding with agents](https://cursor.com/blog/agent-best-practices) | 产品团队工作流 | 有代码定位、计划、反馈和审阅的示例。即使用其他 Agent，也可以照着观察哪些信息放在第一轮、哪些反馈留到实现之后。 |
+| [Matt Pocock · Real-world feature build with Claude Code](https://www.aihero.dev/real-world-feature-build-with-claude-code) | 作者实战讲解 | 看作者如何靠追问明确需求、拆分可验证的工作项，并根据测试反馈逐轮调整。实践时可沿用团队已有的工单和验证工具。 |
+| [AI Engineer · Matt Pocock 的现场工作流](https://www.youtube.com/watch?v=-QFHIoCo-Ko) | 现场演讲录像 | 从需求、实现和验证中选一个阶段观看，记下哪些决定由人作出，以及 Agent 用什么证据交付结果。 |
+| [Simon Willison · GIF 工具的对话注解](https://simonwillison.net/guides/agentic-engineering-patterns/gif-optimization/) | 作者案例 | 顺着作者的对话阅读工具怎样从初版走到后续修订。自己练习时，为每一轮写清需要保留的行为和新增验收条件。 |
+| [Simon Willison · Codex 桌面端对话记录](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/) | 2026 年 11 月作者实测 | 对照制作视频的初始请求、调整时长的追问和导出的对话。可借鉴尺寸、标签和时长等验收条件，文中结果来自这一个任务。 |
+| [Peter Steinberger · Shipping at Inference-Speed](https://steipete.me/posts/2025/shipping-at-inference-speed) | 作者 Codex 复盘 | 看作者如何提供背景、在同一工作目录安排任务并检查改动。借鉴个人工作流时，按自己的项目设置权限和并行方式。 |
+| [HumanLayer · Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) | 团队经验 | 参考文中对仓库约定和任务资料的组织方式，把可复用的入口与详细参考分开，再检查新会话能否找到关键命令。 |
+| [MartinFowler.com · Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) | 技术文章 | 对照当前对话、长期项目指令、按需加载的 Skills 和独立上下文各自适合存放什么。客户端的配置方式可查对应官方文档。 |
+| [Cursor · Best practices for coding with agents](https://cursor.com/blog/agent-best-practices) | 产品团队工作流 | 对照定位代码、制定计划、反馈和审阅的例子。尝试把任务背景放进第一轮，再根据实现结果提出具体反馈。 |
 
 ## 课程、讲义与可读案例
 
-| 资源 | 类型 | 可以学什么 |
+| 资源 | 类型 | 练习建议 |
 | --- | --- | --- |
-| [DAIR.AI · 少样本提示](https://www.promptingguide.ai/zh/techniques/fewshot) | 中文指南 | 给分类或格式转换加上少量输入与输出对照。先保留一条训练示例中未出现的新输入，检查模型能否迁移。 |
-| [Datawhale · 动手学大模型应用开发](https://github.com/datawhalechina/llm-universe) | 中文开源课程 | 从个人知识库练习走到检索、生成和效果评估。可用自编资料对照「没有找到证据」与「找到材料但答错」，运行时核对课程依赖。 |
-| [Microsoft · Generative AI for Beginners 第 5 课](https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md) | GitHub 课程 | 围绕示例和输出约束逐步调整提示。可先阅读和改写示例，运行课件时按课程配置准备依赖和服务。 |
-| [Hugging Face Agents Course · Messages and Special Tokens](https://huggingface.co/learn/agents-course/unit1/messages-and-special-tokens) | 课程讲义 | 理解界面里的一段话如何变成模型收到的系统、用户和助手消息。使用本地模型时核对其聊天模板。 |
-| [GitHub Copilot · Generate unit tests](https://docs.github.com/en/copilot/tutorials/customization-library/prompt-files/generate-unit-tests) | 编辑器教程 | 从单次聊天迁移到带输入参数的测试生成任务。尝试两次给不同目标函数，检查生成的测试范围是否随参数变化。 |
-| [A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT](https://arxiv.org/abs/2302.11382) | 研究预印本 | 用模式目录为改写、解释和澄清任务找设计思路。适合作为历史参考，效果用当前模型和自己的样例判断。 |
+| [DAIR.AI · 少样本提示](https://www.promptingguide.ai/zh/techniques/fewshot) | 中文指南 | 给分类或格式转换任务补上少量输入与输出示例，再用一条未出现在提示词中的新输入检查效果。 |
+| [Datawhale · 动手学大模型应用开发](https://github.com/datawhalechina/llm-universe) | 中文开源课程 | 从搭建个人知识库入手，练习检索、生成和评估。用自拟资料做两种样例，分别观察检索不到证据和找到证据后答错的情况。运行前可核对课程依赖。 |
+| [Microsoft · Generative AI for Beginners 第 5 课](https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md) | GitHub 课程 | 从改写现有示例开始，逐步调整提示词中的示例与输出约束。需要运行时，按课件说明配置依赖和服务。 |
+| [Hugging Face Agents Course · Messages and Special Tokens](https://huggingface.co/learn/agents-course/unit1/messages-and-special-tokens) | 课程讲义 | 对照系统、用户和助手消息如何按聊天模板传给模型。用本地模型时，可以检查所用模型的模板。 |
+| [GitHub Copilot · Generate unit tests](https://docs.github.com/en/copilot/tutorials/customization-library/prompt-files/generate-unit-tests) | 编辑器教程 | 把一次测试生成任务写成带输入参数的提示词。依次指定两个不同的目标函数，检查生成的测试是否各自覆盖指定函数。 |
+| [A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT](https://arxiv.org/abs/2302.11382) | 研究预印本 | 从模式目录中选一种改写、解释或澄清任务的写法，用现有模型和独立样例检查效果。 |
 
 ## 评估与验收
 
-| 资源 | 类型 | 可以学什么 |
+| 资源 | 类型 | 练习建议 |
 | --- | --- | --- |
-| [Hamel Husain · Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) | 作者评估实践 | 从真实失败类别出发组织小评测。学习过程可用独立创建的练习数据，先把失败描述改成可判定的条件。 |
-| [Hugging Face Cookbook · LLM-as-a-judge](https://huggingface.co/learn/cookbook/en/llm_judge) | 可运行笔记本 | 查看评分标准、候选输出与评分一致性怎样一起检查。用少量人工判断校对裁判模型，具体运行按笔记本的模型和依赖准备。 |
-| [Promptfoo · Getting started](https://www.promptfoo.dev/docs/getting-started/) | 工具教程 | 用同一批输入跑 Prompt 对照，再用断言比较结果。可以从固定字段、预期文本和禁止生成多余字段等容易核对的输出要求开始。 |
-| [Promptfoo · Test Agent Skills](https://www.promptfoo.dev/docs/guides/test-agent-skills/) | 工具教程 | 用同一项任务比较加载技能前后的表现，并检查运行中是否读取了技能。核对当前评估方式支持的客户端和可观测信号。 |
+| [Hamel Husain · Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) | 作者评估实践 | 参考作者如何按失败类型组织小评测，再用自拟样例把失败描述改写成可判定的条件。 |
+| [Hugging Face Cookbook · LLM-as-a-judge](https://huggingface.co/learn/cookbook/en/llm_judge) | 可运行 Notebook | 给候选输出设定评分标准，用少量人工评分检查与裁判模型是否一致。运行条件见 Notebook。 |
+| [Promptfoo · Getting started](https://www.promptfoo.dev/docs/getting-started/) | 工具教程 | 用同一批输入比较提示词的不同版本，先为固定字段、预期文本和允许出现的字段写断言。 |
+| [Promptfoo · Test Agent Skills](https://www.promptfoo.dev/docs/guides/test-agent-skills/) | 工具教程 | 用同一项任务比较启用 Skill 前后的表现，并检查 Agent 在执行中是否读取了它。客户端支持和可记录的运行证据见原文。 |
 
-练习时可以先选一条工作流和一个固定输入，再写下预期输出。分享自己的结果时同时记录模型、工具配置、输入版本和实际验收情况。
+先选一条工作流、一份固定输入和一组预期结果。分享练习时，可以附上模型版本、工具配置、输入版本和验收结果，方便别人复现。
