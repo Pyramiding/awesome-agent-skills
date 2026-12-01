@@ -9,6 +9,7 @@
 | [写作与研究](writing-and-research.md) | 技术文档、证据对照、摘要、表格提取 |
 | [Codex 与 Claude 多轮对话](workflows.md) | 分轮确认、实施与验证，附对话交接模板 |
 | [官方与社区案例](resources/README.md) | 主流助手、编码 Agent、API、GitHub 与其他公开平台 |
+| [ModelScope 开放权重模型](resources/modelscope.md) | 按团队和模型系列浏览，再用固定样例对照输出 |
 | [Skill 短实测](../README.md#短实测) | 对照 TDD、CSV 检查和 PDF 提取的实际运行记录 |
 
 ## 一份通用模板

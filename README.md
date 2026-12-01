@@ -7,6 +7,7 @@
 | [Agent Skills 清单](#目录) | 来自 30 个 GitHub 仓库的 134 个 Agent Skill，覆盖 19 个主题 |
 | [Prompt 实践](prompts/README.md) | 软件工程、数据与大模型、写作与研究的 12 个练习，以及通用模板和改写示例 |
 | [官方与社区案例](prompts/resources/README.md) | ChatGPT、Codex、Claude、Gemini、千问、DeepSeek，以及 GitHub 和其他平台的公开案例 |
+| [ModelScope 开放权重模型](prompts/resources/modelscope.md) | 更多国内外厂商和研究机构的模型卡、原厂用法与对照练习 |
 | [多轮对话练习](prompts/workflows.md) | 用 Codex 和 Claude 做需求实现、缺陷定位、带依据的答复与交接 |
 | [Skill 短实测](#短实测) | TDD、CSV 质量检查和 PDF 表格提取的输入、运行结果与复跑命令 |
 
