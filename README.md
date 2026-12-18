@@ -1,10 +1,12 @@
-# Agent Skills、Prompt 与 Harness 实践
+# Agent Skills、MCP、Prompt 与 Harness 实践
 
-一份中文智能体实践手册。按任务查找 Skill，用 Prompt 练习表达需求，再通过 Harness 管理工具调用、任务进度和结果验收。
+一份中文智能体实践手册。用 Prompt 说清任务，用 Skill 复用工作方法，通过 MCP 连接外部工具，再用 Harness 控制执行和验收。
 
 | 入口 | 内容 |
 | --- | --- |
 | [Agent Skills 清单](#目录) | 来自 71 个 GitHub 仓库的 335 个 Skill，覆盖 54 个主题，包括开发、创作、办公、教学和专业应用。 |
+| [热门 MCP Server](mcp/README.md) | 15 类、70 个服务，附 GitHub 星标、中文简介和使用案例。[第一次调用与排错](mcp/quickstart.md) |
+| [Antigravity 与 AI 编程工具](mcp/clients.md) | 对照 15 款开发工具的 MCP 接入方式，覆盖桌面应用、编辑器和命令行。 |
 | [Agent Harness 工程实践](harness/README.md) | 用离线示例理解执行循环和验收，按任务选读 24 个项目与代码示例、9 篇官方实践和 [11 个配套 Skill](#harness-设计与执行循环)。 |
 | [前沿 Skill 选读](#前沿-skill-选读) | 71 个 Skill，涵盖上下文压缩、智能体评测、推理仿真与机器人策略等 14 个主题，附 3 个对照练习和 9 条上游动态。 |
 | [Prompt 实践](prompts/README.md) | 12 个练习，覆盖软件工程、数据与大模型、写作与研究，并附通用模板。 |
@@ -13,7 +15,7 @@
 | [ModelScope 开放权重模型](prompts/resources/modelscope.md) | 31 个代表权重版本，附模型卡、原厂文档、许可与对照练习。 |
 | [Skill 短实测](#短实测) | 3 个可复现案例，包含 TDD、CSV 质量检查和 PDF 表格提取。 |
 
-Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。清单中的 Skill 名称链接到上游 `SKILL.md`，安装量链接到对应的统计页。
+Agent Skill 是供 Codex、Claude Code、Antigravity 等工具按需加载的任务指引。清单中的 Skill 名称链接到上游 `SKILL.md`，安装量链接到对应的统计页。
 
 安装量取自 [skills.sh](https://skills.sh/)。前 38 个主题采用 **2026-12-01** 的统计，后 16 个主题采用 **2026-12-18** 的统计。各主题按累计安装量降序排列，K 表示千，M 表示百万，`—` 表示未查到可核实的数字。安装量仅供参考，选用前请确认所需的工具、权限和费用。
 
@@ -37,6 +39,7 @@ Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务�
 - [自动实验与模型可解释性](#自动实验与模型可解释性) · [强化学习与推理加速](#强化学习与推理加速) · [推理容量规划与端侧部署](#推理容量规划与端侧部署) · [机器人策略与物理仿真](#机器人策略与物理仿真)
 - [可编程设计与空间交互](#可编程设计与空间交互) · [多模态创作与质量评估](#多模态创作与质量评估) · [实时语音与视频理解](#实时语音与视频理解)
 - [Harness 设计与执行循环](#harness-设计与执行循环) · [Harness 验收与迭代](#harness-验收与迭代) · [离线示例](harness/README.md#运行离线示例)
+- [MCP 服务分类](mcp/README.md#分类目录) · [开发工具对照](mcp/clients.md) · [MCP 查询实测](mcp/quickstart.md#查询公开文档)
 
 ## 按任务选 Skill
 

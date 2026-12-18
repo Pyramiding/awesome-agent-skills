@@ -17,6 +17,8 @@
 
 Google 已在 2026-06-18 将 Gemini CLI 的个人免费及 Google AI Pro、Ultra 用户迁移到 Antigravity CLI。企业许可证和已有 API 密钥的适用情况见官方说明。 [Google 迁移公告](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)
 
+[Antigravity 的 App、IDE 与 CLI](../../mcp/clients.md#google-antigravity) · [用 MCP 查询公开文档](../../mcp/quickstart.md#查询公开文档)
+
 **入门练习**　自拟一张纸船展签，写明名称、材料和颜色，尺寸留空。第一轮请模型提取这四个字段，第二轮补充字段类型和缺值规则，要求尺寸缺失时返回 `null`。检查返回值能否被解析为 JSON，并核对颜色与原文一致、尺寸字段存在且值为 `null`。
 
 ## 千问与 Qwen
