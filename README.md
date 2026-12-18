@@ -1,10 +1,11 @@
-# Agent Skills 与 Prompt 实践
+# Agent Skills、Prompt 与 Harness 实践
 
-一份中文 Agent Skill 与 Prompt 实践手册。按任务查找 Skill，复制 Prompt 练习，或跟着样例复现一次完整流程。
+一份中文智能体实践手册。按任务查找 Skill，用 Prompt 练习表达需求，再通过 Harness 管理工具调用、任务进度和结果验收。
 
 | 入口 | 内容 |
 | --- | --- |
-| [Agent Skills 清单](#目录) | 来自 70 个 GitHub 仓库的 324 个 Skill，覆盖 52 个主题，包括开发、创作、办公、教学和专业应用。 |
+| [Agent Skills 清单](#目录) | 来自 71 个 GitHub 仓库的 335 个 Skill，覆盖 54 个主题，包括开发、创作、办公、教学和专业应用。 |
+| [Agent Harness 工程实践](harness/README.md) | 用离线示例理解执行循环和验收，按任务选读 24 个项目与代码示例、9 篇官方实践和 [11 个配套 Skill](#harness-设计与执行循环)。 |
 | [前沿 Skill 选读](#前沿-skill-选读) | 71 个 Skill，涵盖上下文压缩、智能体评测、推理仿真与机器人策略等 14 个主题，附 3 个对照练习和 9 条上游动态。 |
 | [Prompt 实践](prompts/README.md) | 12 个练习，覆盖软件工程、数据与大模型、写作与研究，并附通用模板。 |
 | [Codex 与 Claude 多轮对话](prompts/workflows.md) | 分轮澄清需求、定位缺陷、核对回答依据和交接工作。 |
@@ -14,7 +15,7 @@
 
 Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。清单中的 Skill 名称链接到上游 `SKILL.md`，安装量链接到对应的统计页。
 
-安装量取自 [skills.sh](https://skills.sh/)。前 38 个主题采用 **2026-12-01** 的统计，新增的 14 个主题采用 **2026-12-18** 的统计。各主题按累计安装量降序排列，K 表示千，M 表示百万，`—` 表示未查到可核实的数字。安装量仅供参考，选用前请确认所需的工具、权限和费用。
+安装量取自 [skills.sh](https://skills.sh/)。前 38 个主题采用 **2026-12-01** 的统计，后 16 个主题采用 **2026-12-18** 的统计。各主题按累计安装量降序排列，K 表示千，M 表示百万，`—` 表示未查到可核实的数字。安装量仅供参考，选用前请确认所需的工具、权限和费用。
 
 ## 目录
 
@@ -35,6 +36,7 @@ Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务�
 - [智能体评测与轨迹回放](#智能体评测与轨迹回放) · [联网研究与知识整理](#联网研究与知识整理) · [通过 MCP 分享成果](#通过-mcp-分享成果) · [桌面交互与移动端验证](#桌面交互与移动端验证)
 - [自动实验与模型可解释性](#自动实验与模型可解释性) · [强化学习与推理加速](#强化学习与推理加速) · [推理容量规划与端侧部署](#推理容量规划与端侧部署) · [机器人策略与物理仿真](#机器人策略与物理仿真)
 - [可编程设计与空间交互](#可编程设计与空间交互) · [多模态创作与质量评估](#多模态创作与质量评估) · [实时语音与视频理解](#实时语音与视频理解)
+- [Harness 设计与执行循环](#harness-设计与执行循环) · [Harness 验收与迭代](#harness-验收与迭代) · [离线示例](harness/README.md#运行离线示例)
 
 ## 按任务选 Skill
 
@@ -513,7 +515,7 @@ npx skills add mattpocock/skills --skill grill-with-docs
 
 ## 前沿 Skill 选读
 
-下方 14 个主题收录了近期更新的 Skill，也保留了可供对照的成熟方法。选编时核对了上游指引，尚未逐项实测。可以用公开资料或虚构样例做以下三个练习。
+从「跨会话开发与并行实现」到「实时语音与视频理解」的 14 个主题收录了近期更新的 Skill，也保留了可供对照的成熟方法。选编时核对了上游指引，尚未逐项实测。可以用公开资料或虚构样例做以下三个练习。
 
 | 想验证的问题 | 推荐做法 | 观察什么 |
 | --- | --- | --- |
@@ -679,3 +681,26 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [realtime](https://github.com/elevenlabs/skills/blob/main/realtime/SKILL.md) | `elevenlabs/skills` | 为 ElevenLabs 对话智能体选择低延迟语音模型，配置实时会话并排查语音切换问题。 | [8.1K](https://skills.sh/elevenlabs/skills/realtime) |
 | [vss-summarize-video](https://github.com/NVIDIA/skills/blob/main/skills/vss-summarize-video/SKILL.md) | `NVIDIA/skills` | 用 NVIDIA VSS 分析录播视频，经人工确认后生成内容摘要。 | [2.0K](https://skills.sh/nvidia/skills/vss-summarize-video) |
 | [vss-ask-video](https://github.com/NVIDIA/skills/blob/main/skills/vss-ask-video/SKILL.md) | `NVIDIA/skills` | 针对已分析的视频继续追问，结合存储的分析结果回到相关时间段核对。 | [1.9K](https://skills.sh/nvidia/skills/vss-ask-video) |
+
+## Harness 设计与执行循环
+
+先读 [Agent Harness 工程实践](harness/README.md)，或从已有的 [harness-engineering](#上下文管理与压缩实验) 入手，确定哪些文件允许改动、哪些验收规则必须固定。
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [continuous-agent-loop](https://github.com/affaan-m/ECC/blob/main/skills/continuous-agent-loop/SKILL.md) | `affaan-m/ECC` | 把长任务拆成可重复执行的步骤，为每轮安排自检、暂停条件和失败后的恢复动作。 | [7.9K](https://skills.sh/affaan-m/ecc/continuous-agent-loop) |
+| [loop-design-check](https://github.com/affaan-m/ECC/blob/main/skills/loop-design-check/SKILL.md) | `affaan-m/ECC` | 审查循环的退出条件，找出无效重试、绕过验收和过早宣告成功的路径。 | [6.6K](https://skills.sh/affaan-m/ecc/loop-design-check) |
+| [deepseek-harness-setup](https://github.com/affaan-m/ECC/blob/main/skills/deepseek-harness-setup/SKILL.md) | `affaan-m/ECC` | 按 ECC 社区指南在 DeepSeek Harness 中接入 Skill 和钩子，排查加载顺序及事件兼容性。 | [3.9K](https://skills.sh/affaan-m/ecc/deepseek-harness-setup) |
+| [filesystem-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/filesystem-context/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 把长工具输出、任务进度和交接记录写入文件，下一轮只读需要的片段。 | [560](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering/filesystem-context) |
+| [tool-design](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/tool-design/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 明确工具的用途、输入参数、返回格式和出错后的恢复步骤，让模型能选对工具并修正调用。 | [419](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering/tool-design) |
+| [harness-engineering-playbook](https://github.com/broomva/skills/blob/main/skills/governance/harness-engineering-playbook/SKILL.md) | `broomva/skills` | 用 AGENTS.md 指引仓库导航，以 PLANS.md 记录计划，再把可重复的检查接入 CI。 | [21](https://skills.sh/broomva/skills) |
+
+## Harness 验收与迭代
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [verification-loop](https://github.com/affaan-m/ECC/blob/main/skills/verification-loop/SKILL.md) | `affaan-m/ECC` | 用项目指定的命令检查构建、类型、静态分析和测试，最后核对改动范围。 | [9.3K](https://skills.sh/affaan-m/ecc/verification-loop) |
+| [eval-harness](https://github.com/affaan-m/ECC/blob/main/skills/eval-harness/SKILL.md) | `affaan-m/ECC` | 编码前先定义能力测试和回归用例，分别统计多次尝试中至少一次通过和每次都通过的比例。 | [8.3K](https://skills.sh/affaan-m/ecc/eval-harness) |
+| [agent-eval](https://github.com/affaan-m/ECC/blob/main/skills/agent-eval/SKILL.md) | `affaan-m/ECC` | 用同一批任务对照不同编码智能体或配置，记录通过率、耗时、费用和多次运行的一致性。 | [7.8K](https://skills.sh/affaan-m/ecc/agent-eval) |
+| [gan-style-harness](https://github.com/affaan-m/ECC/blob/main/skills/gan-style-harness/SKILL.md) | `affaan-m/ECC` | 把实现和评审交给两个角色，让评审者依据验收条件给出具体反馈，再由实现者修订。 | [6.7K](https://skills.sh/affaan-m/ecc/gan-style-harness) |
+| [self-improvement-loops](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-improvement-loops/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 从失败轨迹提出小范围的 Harness 修改，用独立评测检查收益和旧任务上的退化。 | [227](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering/self-improvement-loops) |

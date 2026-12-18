@@ -8,6 +8,7 @@
 | [数据与大模型](data-and-llm.md) | 检查数据质量、评估分类模型、用来源支持回答和提取结构化字段。 |
 | [写作与研究](writing-and-research.md) | 写技术文档、比较证据、整理摘要和提取表格。 |
 | [Codex 与 Claude 多轮对话](workflows.md) | 分轮澄清、实施和验证，并用模板交接进度。 |
+| [Harness 对照练习](../harness/README.md#给-codex-或-claude-的练习) | 固定验收规则和样例，观察重试预算对结果的影响。 |
 | [官方与社区案例](resources/README.md) | 按助手、编码 Agent、API 或社区主题查阅公开案例。 |
 | [ModelScope 开放权重模型](resources/modelscope.md) | 按团队和模型系列查阅模型卡，用同一组样例对照输出。 |
 | [Skill 短实测](../README.md#短实测) | 查看 TDD、CSV 检查和 PDF 表格提取的实际结果与复现步骤。 |
