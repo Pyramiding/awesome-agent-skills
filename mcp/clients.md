@@ -2,7 +2,9 @@
 
 [返回总目录](../README.md) · [70 个 MCP Server](README.md) · [接入与排错](quickstart.md)
 
-想让 AI 操作项目，先按工作习惯选宿主工具，再为它接入需要的 MCP Server。这里按产品整理 **15 个支持 MCP 的开发工具**，同一产品的桌面应用、编辑器和命令行合并计算。资料核对日期为 2026-12-18。
+想让 AI 操作项目，先按工作习惯选宿主工具，再为它接入需要的 MCP Server。本页按产品整理 **15 个支持 MCP 的开发工具**，同一产品的桌面应用、编辑器和命令行合并计算。资料核对日期为 2026-12-18。
+
+[国内 AI 工具专题](china.md)另收录 **20 款**办公助手、编程工具和智能体平台。两页合计 **35 款**。可从 [WorkBuddy](china.md#用-workbuddy-核对活动日程) 或 [WorkBuddy Code（原 CodeBuddy）](china.md#用-workbuddy-code-核对接口) 的配置练习开始。
 
 ## Google Antigravity
 
@@ -37,8 +39,8 @@
 | [Devin Desktop](https://docs.devin.ai/desktop/devin-local/customizations)（[原 Windsurf 桌面端](https://devin.ai/desktop)） | 为 Devin Local 按项目或用户范围配置服务。 | 从测试项目取一条待办，生成验证清单，保留状态不变。 |
 | [VS Code 与 GitHub Copilot](https://code.visualstudio.com/docs/agent-customization/mcp-servers) | 用命令面板的 `MCP: Add Server` 按向导接入。 | 用 Chrome DevTools 分析本地页面，再回到编辑器定位最早的报错。 |
 | [Kiro](https://kiro.dev/docs/mcp/) | 在 IDE 中配置外部检索、服务和工具。 | 对照 Terraform Registry 中的模块文档，检查规格草案是否漏了必填参数。 |
-| [TRAE](https://docs.trae.cn/ide_add-mcp-servers) | 可从内置 MCP 市场添加，也能手动配置。 | 在本地测试环境用 Playwright 输入空值，核对表单提示与按钮状态。 |
-| [Qoder](https://docs.qoder.com/user-guide/chat/model-context-protocol) | 给编程助手接入外部工具或远程文档服务。 | 查询一个公开 SDK 的版本文档，列出示例项目中需要复核的旧用法。 |
+| [TRAE](https://docs.trae.cn/ide_add-mcp-servers) | 这里介绍 IDE，另见[轻量版（原扣子）](china.md#桌面办公与通用助手)。可从内置 MCP 市场添加，也能手动配置。 | 在本地测试环境用 Playwright 输入空值，核对表单提示与按钮状态。 |
+| [Qoder](https://docs.qoder.com/user-guide/chat/model-context-protocol) | 给编程助手接入外部工具或远程文档服务。国内版另见 [Qoder CN IDE（原通义灵码）](https://docs.qoder.cn/user-guide/guide-for-using-mcp)。 | 查询一个公开 SDK 的版本文档，列出示例项目中需要复核的旧用法。 |
 | [Zed](https://zed.dev/docs/ai/mcp) · [源码](https://github.com/zed-industries/zed) | 在 Agent Panel 中使用 MCP 工具并配置操作权限。 | 只开放读文件和检索工具，列出练习项目里含测试断言的文件。 |
 | [Cline](https://docs.cline.bot/mcp/mcp-overview) · [源码](https://github.com/cline/cline) | 在开发会话里把本地项目与 MCP 工具结合。 | 读取演示页的控制台异常，给出复现过程和最小测试建议。 |
 

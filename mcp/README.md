@@ -1,10 +1,10 @@
 # 热门 MCP Server 清单
 
-[返回总目录](../README.md) · [按开发工具选择接入方式](clients.md) · [第一次调用与排错](quickstart.md)
+[返回总目录](../README.md) · [编程工具](clients.md) · [国内 AI 工具与平台](china.md) · [第一次调用与排错](quickstart.md)
 
 共 **70 个 MCP Server**，按任务分为 **15 类**，来自 **66 个 GitHub 仓库**。不知道从哪开始，可以先用 [Cloudflare Docs](quickstart.md#查询公开文档) 做一次无需登录的文档查询。
 
-[模型上下文协议（MCP）](https://modelcontextprotocol.io/docs/learn/architecture)让开发工具与外部服务交换信息。以查文档为例，Antigravity 是宿主，它的 MCP 客户端连接服务端，服务端提供检索工具。Skill 可以规定查哪些资料、如何核实，Harness 负责控制执行和验收。
+[模型上下文协议（MCP）](https://modelcontextprotocol.io/docs/learn/architecture)让办公助手、开发工具和智能体平台与外部服务交换信息。以查文档为例，Antigravity 是宿主，它的 MCP 客户端连接服务端，服务端提供检索工具。Skill 可以规定查哪些资料、如何核实，Harness 负责控制执行和验收。
 
 ## 按任务快速选择
 
@@ -180,4 +180,4 @@
 
 [官方 Registry](https://registry.modelcontextprotocol.io/) 可按名称查服务和发布信息。[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) 收录更多社区实现。发现同名项目时，先核对发布者、源代码和服务地址。可用 [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) 逐项查看工具和参数。
 
-[回到分类目录](#分类目录) · [比较开发工具](clients.md) · [查看接入示例](quickstart.md)
+[回到分类目录](#分类目录) · [比较开发工具](clients.md) · [WorkBuddy 与 CodeBuddy](china.md) · [查看接入示例](quickstart.md)

@@ -7,6 +7,7 @@
 | [Agent Skills 清单](#目录) | 来自 71 个 GitHub 仓库的 335 个 Skill，覆盖 54 个主题，包括开发、创作、办公、教学和专业应用。 |
 | [热门 MCP Server](mcp/README.md) | 15 类、70 个服务，附 GitHub 星标、中文简介和使用案例。[第一次调用与排错](mcp/quickstart.md) |
 | [Antigravity 与 AI 编程工具](mcp/clients.md) | 对照 15 款开发工具的 MCP 接入方式，覆盖桌面应用、编辑器和命令行。 |
+| [国内 AI 工具与 MCP](mcp/china.md) | 新增 20 款办公助手、编程工具和智能体平台，含 [WorkBuddy 日程校对](mcp/china.md#用-workbuddy-核对活动日程) 与 [WorkBuddy Code（原 CodeBuddy）接口核对](mcp/china.md#用-workbuddy-code-核对接口)。 |
 | [Agent Harness 工程实践](harness/README.md) | 用离线示例理解执行循环和验收，按任务选读 24 个项目与代码示例、9 篇官方实践和 [11 个配套 Skill](#harness-设计与执行循环)。 |
 | [前沿 Skill 选读](#前沿-skill-选读) | 71 个 Skill，涵盖上下文压缩、智能体评测、推理仿真与机器人策略等 14 个主题，附 3 个对照练习和 9 条上游动态。 |
 | [Prompt 实践](prompts/README.md) | 12 个练习，覆盖软件工程、数据与大模型、写作与研究，并附通用模板。 |
@@ -39,7 +40,7 @@ Agent Skill 是供 Codex、Claude Code、Antigravity 等工具按需加载的任
 - [自动实验与模型可解释性](#自动实验与模型可解释性) · [强化学习与推理加速](#强化学习与推理加速) · [推理容量规划与端侧部署](#推理容量规划与端侧部署) · [机器人策略与物理仿真](#机器人策略与物理仿真)
 - [可编程设计与空间交互](#可编程设计与空间交互) · [多模态创作与质量评估](#多模态创作与质量评估) · [实时语音与视频理解](#实时语音与视频理解)
 - [Harness 设计与执行循环](#harness-设计与执行循环) · [Harness 验收与迭代](#harness-验收与迭代) · [离线示例](harness/README.md#运行离线示例)
-- [MCP 服务分类](mcp/README.md#分类目录) · [开发工具对照](mcp/clients.md) · [MCP 查询实测](mcp/quickstart.md#查询公开文档)
+- [MCP 服务分类](mcp/README.md#分类目录) · [开发工具对照](mcp/clients.md) · [国内工具与平台](mcp/china.md) · [MCP 查询实测](mcp/quickstart.md#查询公开文档)
 
 ## 按任务选 Skill
 

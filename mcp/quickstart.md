@@ -1,6 +1,6 @@
 # 第一次调用 MCP Server
 
-[返回服务清单](README.md) · [选择开发工具](clients.md) · [返回总目录](../README.md)
+[返回服务清单](README.md) · [选择开发工具](clients.md) · [国内工具与平台](china.md) · [返回总目录](../README.md)
 
 先选一个明确的验收目标。下面两个练习分别检查远程文档检索和本地文件读取，二者可以独立完成。
 
@@ -17,6 +17,9 @@
 | [Antigravity CLI](https://antigravity.google/docs/mcp/) | `agy mcp add --type http cf-docs-demo https://docs.mcp.cloudflare.com/mcp` | `agy mcp list` |
 | [Codex CLI](https://learn.chatgpt.com/docs/extend/mcp?surface=cli) | `codex mcp add cf-docs-demo --url https://docs.mcp.cloudflare.com/mcp` | `codex mcp list` |
 | [Claude Code](https://code.claude.com/docs/en/mcp) | `claude mcp add --transport http cf-docs-demo https://docs.mcp.cloudflare.com/mcp` | `claude mcp list` |
+| [WorkBuddy Code CLI（原 CodeBuddy）](https://www.codebuddy.cn/docs/cli/mcp) | `codebuddy mcp add --scope user --transport http cf-docs-demo https://docs.mcp.cloudflare.com/mcp` | `codebuddy mcp list` |
+
+WorkBuddy Code CLI 这一行写入用户级配置。使用图形界面时，查看 [WorkBuddy Code IDE 的 JSON 示例](china.md#用-workbuddy-code-核对接口)。办公版 WorkBuddy 的文件服务练习见[活动日程校对](china.md#用-workbuddy-核对活动日程)。
 
 打开新会话，确认能看到 `search_cloudflare_documentation` 工具。若客户端给工具名加上了服务器前缀，按它显示的完整名称选择。
 
@@ -31,7 +34,7 @@ Cloudflare Workers fetch handler request env ctx parameters
 
 ### 核对调用结果
 
-2026-12-18 直接通过 MCP 协议验证了远程端点。以下是调用摘要，三个客户端的添加命令依据各自文档整理，未逐一执行。
+2026-12-18 直接通过 MCP 协议验证了远程端点。以下是调用摘要，各客户端的添加命令依据各自文档整理，未逐一执行。
 
 | 步骤 | 实际观察 |
 | --- | --- |
@@ -41,7 +44,7 @@ Cloudflare Workers fetch handler request env ctx parameters
 
 对照 [Fetch Handler 官方文档](https://developers.cloudflare.com/workers/runtime-apis/handlers/fetch/) 检查答案。三个参数依次表示传入的请求、运行环境的绑定和执行上下文。搜索顺序可能变化，验收时检查工具调用记录、参数顺序和来源链接。
 
-练习结束后，可以在客户端的 MCP 设置中移除本次新增的配置。Antigravity CLI 也可以使用 `agy mcp remove cf-docs-demo`。
+练习结束后，可以在客户端的 MCP 设置中移除本次新增的配置。Antigravity CLI 也可以使用 `agy mcp remove cf-docs-demo`。 WorkBuddy Code CLI 的用户级示例可用 `codebuddy mcp remove cf-docs-demo --scope user` 移除。
 
 ## 只读检查本地示例
 
