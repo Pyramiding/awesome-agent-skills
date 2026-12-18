@@ -4,7 +4,8 @@
 
 | 入口 | 内容 |
 | --- | --- |
-| [Agent Skills 清单](#目录) | 来自 60 个 GitHub 仓库的 253 个 Skill，覆盖 38 个主题，包括开发、创作、办公、教学和专业应用。 |
+| [Agent Skills 清单](#目录) | 来自 70 个 GitHub 仓库的 324 个 Skill，覆盖 52 个主题，包括开发、创作、办公、教学和专业应用。 |
+| [前沿 Skill 选读](#前沿-skill-选读) | 71 个 Skill，涵盖上下文压缩、智能体评测、推理仿真与机器人策略等 14 个主题，附 3 个对照练习和 9 条上游动态。 |
 | [Prompt 实践](prompts/README.md) | 12 个练习，覆盖软件工程、数据与大模型、写作与研究，并附通用模板。 |
 | [Codex 与 Claude 多轮对话](prompts/workflows.md) | 分轮澄清需求、定位缺陷、核对回答依据和交接工作。 |
 | [官方与社区案例](prompts/resources/README.md) | 78 个资料入口，涵盖 ChatGPT、Codex、Claude、Gemini、千问、DeepSeek 及开发者社区。 |
@@ -13,7 +14,7 @@
 
 Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务指引。清单中的 Skill 名称链接到上游 `SKILL.md`，安装量链接到对应的统计页。
 
-安装量为 **2026-12-01** 查阅时的公开统计。各分类按已查到的累计安装量从高到低排列，K 表示千，M 表示百万，`—` 表示本次未取得可以核实的数字。 [skills.sh](https://skills.sh/)
+安装量取自 [skills.sh](https://skills.sh/)。前 38 个主题采用 **2026-12-01** 的统计，新增的 14 个主题采用 **2026-12-18** 的统计。各主题按累计安装量降序排列，K 表示千，M 表示百万，`—` 表示未查到可核实的数字。安装量仅供参考，选用前请确认所需的工具、权限和费用。
 
 ## 目录
 
@@ -29,6 +30,11 @@ Agent Skill 是供 Codex、Claude Code、Cursor 等工具按需加载的任务�
 - [翻译与内容发布](#翻译与内容发布) · [电子表格与数据报告](#电子表格与数据报告) · [项目协调与产品运营](#项目协调与产品运营) · [人力资源与招聘](#人力资源与招聘)
 - [销售与客户关系](#销售与客户关系) · [财务与经营分析](#财务与经营分析) · [电商运营与商品管理](#电商运营与商品管理) · [课堂教学与学习评估](#课堂教学与学习评估)
 - [科研方法与实验设计](#科研方法与实验设计) · [地理信息与地图制图](#地理信息与地图制图) · [参数化建模与数字制造](#参数化建模与数字制造)
+
+- [前沿 Skill 选读](#前沿-skill-选读) · [跨会话开发与并行实现](#跨会话开发与并行实现) · [持久化智能体与沙箱](#持久化智能体与沙箱) · [上下文管理与压缩实验](#上下文管理与压缩实验)
+- [智能体评测与轨迹回放](#智能体评测与轨迹回放) · [联网研究与知识整理](#联网研究与知识整理) · [通过 MCP 分享成果](#通过-mcp-分享成果) · [桌面交互与移动端验证](#桌面交互与移动端验证)
+- [自动实验与模型可解释性](#自动实验与模型可解释性) · [强化学习与推理加速](#强化学习与推理加速) · [推理容量规划与端侧部署](#推理容量规划与端侧部署) · [机器人策略与物理仿真](#机器人策略与物理仿真)
+- [可编程设计与空间交互](#可编程设计与空间交互) · [多模态创作与质量评估](#多模态创作与质量评估) · [实时语音与视频理解](#实时语音与视频理解)
 
 ## 按任务选 Skill
 
@@ -376,8 +382,8 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [scenario-textures](https://github.com/scenario-labs/skills/blob/main/skills/scenario-textures/SKILL.md) | `scenario-labs/skills` | 生成无缝可平铺的 PBR 纹理，并按目标引擎检查尺寸。 | [1.4K](https://skills.sh/scenario-labs/skills/scenario-textures) |
 | [scenario-skyboxes](https://github.com/scenario-labs/skills/blob/main/skills/scenario-skyboxes/SKILL.md) | `scenario-labs/skills` | 制作 360 度全景图和天空盒，检查接缝后导出引擎素材。 | [1.3K](https://skills.sh/scenario-labs/skills/scenario-skyboxes) |
 | [blender-modeler](https://github.com/arjun988/blender-skills/blob/main/.claude/skills/blender-modeler/SKILL.md) | `arjun988/blender-skills` | 在 Blender 里搭建模型轮廓，组织集合并用修改器执行非破坏性网格编辑。 | [1.2K](https://skills.sh/arjun988/blender-skills/blender-modeler) |
-| [scenario-blender](https://github.com/scenario-labs/skills/blob/main/skills/scenario-blender/SKILL.md) | `scenario-labs/skills` | 通过 Scenario 的本地 Blender 扩展读取当前场景，并为场景生成或放入素材。 | [991](https://skills.sh/scenario-labs/skills/scenario-blender) |
 | [scenario-video-to-motion](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-to-motion/SKILL.md) | `scenario-labs/skills` | 从视频提取动作，将动作导出或应用到绑定骨骼的角色。 | [839](https://skills.sh/scenario-labs/skills/scenario-video-to-motion) |
+| [scenario-blender](https://github.com/scenario-labs/blender-plugin/blob/main/skills/scenario-blender/SKILL.md) | `scenario-labs/blender-plugin` | 通过 Scenario 的本地 Blender 扩展读取当前场景，并为场景生成或放入素材。 | — |
 
 ## 小说创作与互动叙事
 
@@ -504,3 +510,172 @@ npx skills add mattpocock/skills --skill grill-with-docs
 | [parametric-3d-printing](https://github.com/flowful-ai/cad-skill/blob/main/SKILL.md) | `flowful-ai/cad-skill` | 用 CadQuery 为外壳、支架等普通零件建模，检查预览和打印尺寸，再导出 STL。 | [375](https://skills.sh/flowful-ai/cad-skill/parametric-3d-printing) |
 | [print3d](https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/SKILL.md) | `earthtojake/text-to-cad` | 用 OrcaSlicer 将 STL、3MF 或 OBJ 切片为 G-code，按打印机型号准备输出文件。 | [342](https://skills.sh/earthtojake/text-to-cad/print3d) |
 | [schematic-analyzer](https://github.com/Seeed-Studio/ai-skills/blob/main/skills/schematic-analyzer/SKILL.md) | `Seeed-Studio/ai-skills` | 阅读 KiCad 或 OrCAD/Allegro 原理图，梳理元件、网络和电路模块。 | — |
+
+## 前沿 Skill 选读
+
+下方 14 个主题收录了近期更新的 Skill，也保留了可供对照的成熟方法。选编时核对了上游指引，尚未逐项实测。可以用公开资料或虚构样例做以下三个练习。
+
+| 想验证的问题 | 推荐做法 | 观察什么 |
+| --- | --- | --- |
+| 长会话该由谁决定何时压缩？ | 用 [compaction-control-profiling](#上下文管理与压缩实验) 固定模型和任务，逐档缩减上下文预算。 | 分别记录模型主动压缩和框架自动压缩时的任务完成率、遗漏约束数、重读次数。 |
+| 智能体给错答案，是检索出错还是生成出错？ | 用[评测与轨迹回放](#智能体评测与轨迹回放)里的 `evaluate-rag` 检查一组带出处的问答，再用同一批题复测。 | 把「没找到原文」和「找到了却答错」分开计数，检查修复是否影响原本答对的题。 |
+| 推理服务该选多少张卡？ | 从[容量规划](#推理容量规划与端侧部署)的两项 AISim 指引入手，先根据请求速率和延迟目标选卡，再固定硬件比较配置。 | 记录模拟结果与候选配置，最后用真实硬件压测核对首个 token 的延迟和吞吐量。 |
+
+### 2026 年 12 月上游动态
+
+日期按 GitHub 提交时间（UTC）记录，点击项目名可以查看对应改动。
+
+| 日期 | 项目 | 值得关注的变化 |
+| --- | --- | --- |
+| 12-17 | [LangChain](https://github.com/langchain-ai/langchain-skills/commit/0bcf6cae1656b34312d653cbed319982fee79e46) | 托管智能体的入口从 `langchain-managed-deep-agents` 更名为 `langchain-managed-agents`，命令行工具仍叫 `mda`。 |
+| 12-16 | [Datadog](https://github.com/datadog-labs/agent-skills/commit/cd03d67a0fe323af6a22624cece82f647c013575) | 新增 `dd-instrument-ai-guard`，可通过 MCP 获取当前应用的 AI Guard 接入步骤。 |
+| 12-14 | [Scenario Blender](https://github.com/scenario-labs/skills/commit/89a1536b55e4361309dc54491597f9429de2ca43) | `scenario-blender` 迁至独立插件仓库，原有的[三维建模条目](#三维建模与角色动画)已更新。 |
+| 12-13 | [Scenario HappyWan](https://github.com/scenario-labs/skills/commit/d468b279650ec64f48e95367af24ea2acda21c80) | 新增多镜头视频创作指引，可用时间码控制镜头节奏，配合音频和角色参考。 |
+| 12-10 | [Hugging Face](https://github.com/huggingface/skills/commit/6da9c9fd73dc7845dc809caafba3afd7c9282afb) | 通过 Skills-over-MCP 分发首批技能，支持发布静态网页和分享可公开的会话轨迹。 |
+| 12-08 | [NVIDIA Unreal Engine](https://github.com/NVIDIA/skills/commit/204c18af374bf260bba8308c01a2807691cad73d) | 收录引擎会话控制和 GPU 性能分析指引，可从单帧耗时排查卡顿。 |
+| 12-07 | [Argent](https://github.com/software-mansion/argent/commit/fefc85b2e5fd179c8d91109773fbd4af9ab62ff8) | 把界面验证和性能分析相关操作归并到 `argent-ui-testing` 和 `argent-profiler` 两个入口。 |
+| 12-04 | [Matt Pocock](https://github.com/mattpocock/skills/commit/e007eb33b5fe650cfbadfac8568a49e453a6204a) | `wayfinder` 遇到需要做原型的决策时，交给 `prototype` 定义验证任务。 |
+| 12-02 | [NVIDIA AISim](https://github.com/NVIDIA/skills/commit/68a65e50ac0103d58ed8785682caaf5c1a5debec) | 收录两种 CPU 仿真工作流，分别用于推理硬件选型和既定硬件下的部署配置搜索。 |
+
+## 跨会话开发与并行实现
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [handoff](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) | `mattpocock/skills` | 将当前会话整理成交接文档，写清已做的决定、未完成的任务和下一步要读的文件。 | [1.3M](https://skills.sh/mattpocock/skills/handoff) |
+| [prototype](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md) | `mattpocock/skills` | 用一次性原型验证一个设计问题，例如撤销操作是否能正确恢复状态。 | [1.2M](https://skills.sh/mattpocock/skills/prototype) |
+| [wayfinder](https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md) | `mattpocock/skills` | 把跨多次会话的需求拆成相互关联的决策工单，标出哪些问题要先解决。 | [925.9K](https://skills.sh/mattpocock/skills/wayfinder) |
+| [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md) | `mattpocock/skills` | 编写 AGENTS.md、CLAUDE.md 和 Skill 文档，让智能体先读必要规则，再按任务查细节。 | [680.6K](https://skills.sh/mattpocock/skills/writing-for-agents) |
+| [retro](https://github.com/mattpocock/skills/blob/main/skills/engineering/retro/SKILL.md) | `mattpocock/skills` | 复盘一次编码会话，从反复查找、误读和返工中找出值得补充的文档或自动检查。 | [473.3K](https://skills.sh/mattpocock/skills/retro) |
+| [implement-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md) | `mattpocock/skills` | 按依赖关系安排子智能体并行实现规格中的工单，在同一条集成分支汇合并验证。 | [470.4K](https://skills.sh/mattpocock/skills/implement-spec) |
+
+## 持久化智能体与沙箱
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [agents-sdk](https://github.com/cloudflare/skills/blob/main/skills/agents-sdk/SKILL.md) | `cloudflare/skills` | 用 Cloudflare Agents SDK 在 Workers 上构建能保存状态、定时执行和调用工具的智能体。 | [154.0K](https://skills.sh/cloudflare/skills/agents-sdk) |
+| [sandbox-next](https://github.com/cloudflare/skills/blob/main/skills/sandbox-next/SKILL.md) | `cloudflare/skills` | 用 Cloudflare Sandbox SDK 1.0 预览版隔离运行代码，管理沙箱中的进程和文件。 | [109.5K](https://skills.sh/cloudflare/skills/sandbox-next) |
+| [workflow](https://github.com/vercel/workflow/blob/main/skills/workflow/SKILL.md) | `vercel/workflow` | 用 Vercel Workflow SDK 拆分可恢复的步骤，让任务在重启、重试或等待外部事件后继续。 | [5.7K](https://skills.sh/vercel/workflow/workflow) |
+| [langchain-managed-agents](https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-managed-agents/SKILL.md) | `langchain-ai/langchain-skills` | 用 Python 或 TypeScript 编写 LangSmith 托管智能体，通过 mda 命令行工具测试和部署。 | — |
+
+## 上下文管理与压缩实验
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [context-compression](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-compression/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 为长会话设计结构化摘要，保留关键决策、修改过的文件和待办事项。 | [1.1K](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering/context-compression) |
+| [harness-engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/harness-engineering/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 为自动实验划定可修改的代码和固定的评测规则，安排日志记录、回滚和人工确认。 | [269](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering/harness-engineering) |
+| [self-managed-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-managed-context/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 让模型自行整理上下文，固定关键指令，记录每次编辑，并在超出预算时回滚。 | [95](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering) |
+| [compaction-control-profiling](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/compaction-control-profiling/SKILL.md) | `muratcankoylan/Agent-Skills-for-Context-Engineering` | 实验性指引。逐档收紧上下文预算，对比模型主动压缩与框架自动压缩的效果和资料重读率。 | [10](https://skills.sh/muratcankoylan/agent-skills-for-context-engineering) |
+
+## 智能体评测与轨迹回放
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [validate-evaluator](https://github.com/ai-evals-course/evals-skills/blob/main/skills/validate-evaluator/SKILL.md) | `ai-evals-course/evals-skills` | 用人工标注校准大模型裁判，分开检查它会漏掉哪些错误、又会误判哪些正确回答。 | [1.5K](https://skills.sh/ai-evals-course/evals-skills/validate-evaluator) |
+| [evaluate-rag](https://github.com/ai-evals-course/evals-skills/blob/main/skills/evaluate-rag/SKILL.md) | `ai-evals-course/evals-skills` | 分别检查检索结果有没有覆盖证据、生成的回答有没有忠实引用证据。 | [1.3K](https://skills.sh/ai-evals-course/evals-skills/evaluate-rag) |
+| [langchain-agent-tracing](https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-agent-tracing/SKILL.md) | `langchain-ai/langchain-skills` | 在 LangSmith 中串起多轮对话和工具调用，跟踪请求在哪个步骤偏离预期。 | [1.2K](https://skills.sh/langchain-ai/langchain-skills/langchain-agent-tracing) |
+| [langchain-agent-monitoring](https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-agent-monitoring/SKILL.md) | `langchain-ai/langchain-skills` | 给线上运行或整段对话打分，按质量信号触发告警或人工复核。 | [1.1K](https://skills.sh/langchain-ai/langchain-skills/langchain-agent-monitoring) |
+| [langchain-agent-experiments](https://github.com/langchain-ai/langchain-skills/blob/main/skills/langchain-agent-experiments/SKILL.md) | `langchain-ai/langchain-skills` | 在固定数据集上离线对比两个版本，找出从答对变成答错的样本。 | [910](https://skills.sh/langchain-ai/langchain-skills/langchain-agent-experiments) |
+| [agent-observability-replay-trace](https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-replay-trace/SKILL.md) | `datadog-labs/agent-skills` | 取一条 Datadog 运行轨迹，用本地代码重放，对比修改前后的输出。 | [212](https://skills.sh/datadog-labs/agent-skills/agent-observability-replay-trace) |
+| [agent-observability-build-eval-from-annotations](https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-build-eval-from-annotations/SKILL.md) | `datadog-labs/agent-skills` | 从 Datadog 人工标注中提炼评分标准，迭代评测提示词，保留表现更好的版本。 | [95](https://skills.sh/datadog-labs/agent-skills/agent-observability-build-eval-from-annotations) |
+| [dd-instrument-ai-guard](https://github.com/datadog-labs/agent-skills/blob/main/dd-instrument-ai-guard/SKILL.md) | `datadog-labs/agent-skills` | 借助 Datadog MCP 为 Python、Node.js 或 Ruby 大模型应用接入 AI Guard，检查接入是否生效。 | — |
+
+## 联网研究与知识整理
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [research](https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md) | `mattpocock/skills` | 围绕一个问题查阅一手资料，将证据、结论和出处整理成仓库里的 Markdown 文件。 | [924.1K](https://skills.sh/mattpocock/skills/research) |
+| [firecrawl-monitor](https://github.com/firecrawl/skills/blob/main/skills/core/firecrawl-monitor/SKILL.md) | `firecrawl/skills` | 定期检查指定网页的变化，通过邮件或 Webhook 通知更新，适合跟踪版本说明。 | [9.2K](https://skills.sh/firecrawl/skills/firecrawl-monitor) |
+| [firecrawl-deep-research](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-deep-research/SKILL.md) | `firecrawl/skills` | 围绕同一问题交叉核对多个来源，把反方观点、未解问题和引文写进报告。 | [6.1K](https://skills.sh/firecrawl/skills/firecrawl-deep-research) |
+| [firecrawl-research-papers](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-research-papers/SKILL.md) | `firecrawl/skills` | 用语义检索查找论文，沿相关文献扩展阅读，再回到正文核实关键论断。 | [5.9K](https://skills.sh/firecrawl/skills/firecrawl-research-papers) |
+| [firecrawl-knowledge-ingest](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-knowledge-ingest/SKILL.md) | `firecrawl/skills` | 将允许采集的文档站点导出为本地 Markdown 或 JSON，处理分页和动态加载的内容。 | [3.4K](https://skills.sh/firecrawl/skills/firecrawl-knowledge-ingest) |
+
+## 通过 MCP 分享成果
+
+这两项通过 [Hugging Face 的 MCP 服务](https://github.com/huggingface/skills/blob/main/mcp-skills/README.md)分发，使用前需连接服务并完成认证。下表链接到 PTC 版本的指引。练习时只用自行编写的虚构内容，发布前先核对可见范围和上传内容。
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [hf-share-trace](https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-share-trace/SKILL.md) | `huggingface/skills` | 经授权将可公开的 Codex、Claude Code 等会话轨迹分享至 Hugging Face Hub，方便复查工具调用顺序。 | [1](https://skills.sh/huggingface/skills) |
+| [hf-space-static](https://github.com/huggingface/skills/blob/main/mcp-skills/ptc/hf-space-static/SKILL.md) | `huggingface/skills` | 将静态 HTML、CSS 和 JavaScript 页面发布或更新到 Hugging Face Spaces，适合交互报告与演示。 | [1](https://skills.sh/huggingface/skills) |
+
+## 桌面交互与移动端验证
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [argent-lens](https://github.com/software-mansion/argent/blob/main/packages/skills/skills/argent-lens/SKILL.md) | `software-mansion/argent` | 启用 Argent Lens 后，在当前界面展示多套设计方案，直接比较排版和交互差异。 | [31.7K](https://skills.sh/software-mansion/argent/argent-lens) |
+| [agent-desktop](https://github.com/vercel-labs/agent-desktop/blob/main/skills/agent-desktop/SKILL.md) | `vercel-labs/agent-desktop` | 通过原生辅助功能树定位控件，在 macOS、Windows 或 Linux 应用中执行操作并读取结果。 | [17.7K](https://skills.sh/vercel-labs/agent-desktop/agent-desktop) |
+| [argent-ui-testing](https://github.com/software-mansion/argent/blob/main/packages/skills/skills/argent-ui-testing/SKILL.md) | `software-mansion/argent` | 逐步复测界面操作，对比基准截图，录制复现过程并检查运行时权限。 | [1.2K](https://skills.sh/software-mansion/argent/argent-ui-testing) |
+| [argent-profiler](https://github.com/software-mansion/argent/blob/main/packages/skills/skills/argent-profiler/SKILL.md) | `software-mansion/argent` | 用 Hermes、Instruments 或 Perfetto 分析 React Native 和原生应用的卡顿、重复渲染与内存消耗。 | [1.2K](https://skills.sh/software-mansion/argent/argent-profiler) |
+
+## 自动实验与模型可解释性
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [data-designer](https://github.com/NVIDIA/skills/blob/main/skills/data-designer/SKILL.md) | `NVIDIA/skills` | 把数据需求写成合成数据生成流程，定义各列的生成方式和依赖关系。 | [2.8K](https://skills.sh/nvidia/skills/data-designer) |
+| [nemo-rl-auto-research](https://github.com/NVIDIA/skills/blob/main/skills/nemo-rl-auto-research/SKILL.md) | `NVIDIA/skills` | 先为 NeMo RL 训练建立基线，再逐轮检验假设，记录实验配置和结果。 | [1.9K](https://skills.sh/nvidia/skills/nemo-rl-auto-research) |
+| [autoresearch](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/0-autoresearch-skill/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 把快速实验和阶段性复盘分成两层，让前几轮的观察决定下一步检验哪个假设。 | [1.4K](https://skills.sh/orchestra-research/ai-research-skills/autoresearch) |
+| [transformer-lens-interpretability](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/04-mechanistic-interpretability/transformer-lens/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 TransformerLens 缓存和替换中间激活，观察哪些层或注意力头改变了预测。 | [1.2K](https://skills.sh/orchestra-research/ai-research-skills/transformer-lens-interpretability) |
+| [sparse-autoencoder-training](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/04-mechanistic-interpretability/saelens/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 SAELens 训练稀疏自编码器，从混合的神经网络激活中分离可分析的特征。 | [888](https://skills.sh/orchestra-research/ai-research-skills/sparse-autoencoder-training) |
+
+## 强化学习与推理加速
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [tilegym-cutile-autotuning](https://github.com/NVIDIA/skills/blob/main/skills/tilegym-cutile-autotuning/SKILL.md) | `NVIDIA/skills` | 为 NVIDIA cuTile 算子设置候选参数，搜索并验证适合目标输入形状的配置。 | [1.5K](https://skills.sh/nvidia/skills/tilegym-cutile-autotuning) |
+| [grpo-rl-training](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/06-post-training/grpo-rl-training/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 TRL 为同一道题采样多份回答，设计奖励并按组内相对得分进行 GRPO 微调。 | [1.3K](https://skills.sh/orchestra-research/ai-research-skills/grpo-rl-training) |
+| [verl-rl-training](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/06-post-training/verl/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 verl 组织分布式强化学习训练，衔接回答生成、奖励计算与策略更新。 | [1.3K](https://skills.sh/orchestra-research/ai-research-skills/verl-rl-training) |
+| [sglang](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/12-inference-serving/sglang/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 SGLang 复用多轮请求的提示前缀，约束 JSON 输出格式并处理工具调用。 | [1.2K](https://skills.sh/orchestra-research/ai-research-skills/sglang) |
+| [speculative-decoding](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/19-emerging-techniques/speculative-decoding/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 对比草稿模型、Medusa 多头预测和前瞻解码，检查候选接受率与生成延迟。 | [1.2K](https://skills.sh/orchestra-research/ai-research-skills/speculative-decoding) |
+| [cuda-kernels](https://github.com/huggingface/kernels/blob/main/kernel-builder/skills/cuda-kernels/SKILL.md) | `huggingface/kernels` | 为 Hugging Face Diffusers 或 Transformers 编写 CUDA 算子，比较不同实现的性能。 | [224](https://skills.sh/huggingface/kernels/cuda-kernels) |
+
+## 推理容量规划与端侧部署
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [dynamo-router-starter](https://github.com/NVIDIA/skills/blob/main/skills/dynamo-router-starter/SKILL.md) | `NVIDIA/skills` | 配置 NVIDIA Dynamo 路由，比较轮询、复用 KV 缓存和优先选择低负载实例等策略。 | [1.9K](https://skills.sh/nvidia/skills/dynamo-router-starter) |
+| [jetson-inference-mem-tune](https://github.com/NVIDIA/skills/blob/main/skills/jetson-inference-mem-tune/SKILL.md) | `NVIDIA/skills` | 为 Jetson 上的语言或视觉语言模型选择推理框架，按可用内存调整运行参数。 | [1.2K](https://skills.sh/nvidia/skills/jetson-inference-mem-tune) |
+| [aisim-gpu-selection-and-sizing](https://github.com/NVIDIA/skills/blob/main/skills/aisim-gpu-selection-and-sizing/SKILL.md) | `NVIDIA/skills` | 给定请求速率和延迟目标，用 AISim 在 CPU 上估算推理需要的 GPU 型号和数量。 | [16](https://skills.sh/nvidia/skills/aisim-gpu-selection-and-sizing) |
+| [aisim-deployment-search](https://github.com/NVIDIA/skills/blob/main/skills/aisim-deployment-search/SKILL.md) | `NVIDIA/skills` | 已确定 GPU 型号和数量时，用 AISim 模拟同一模型的多套服务配置并排序。 | — |
+
+## 机器人策略与物理仿真
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [omniverse-cad-to-simready](https://github.com/NVIDIA/skills/blob/main/skills/omniverse-cad-to-simready/SKILL.md) | `NVIDIA/skills` | 将 CAD 模型整理为可仿真的 USD 资产，补齐材质、碰撞体和物理属性。 | [2.5K](https://skills.sh/nvidia/skills/omniverse-cad-to-simready) |
+| [physical-ai-neural-reconstruction](https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-neural-reconstruction/SKILL.md) | `NVIDIA/skills` | 用 NVIDIA NuRec 处理三维高斯重建、USDZ 渲染与传感器仿真。 | [2.2K](https://skills.sh/nvidia/skills/physical-ai-neural-reconstruction) |
+| [physical-ai-video-data-augmentation](https://github.com/NVIDIA/skills/blob/main/skills/physical-ai-video-data-augmentation/SKILL.md) | `NVIDIA/skills` | 用 NVIDIA OSMO 编排视频数据增强和自动标注任务，在提交前校验输入配置。 | [2.0K](https://skills.sh/nvidia/skills/physical-ai-video-data-augmentation) |
+| [fine-tuning-openvla-oft](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/openvla-oft/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 用 LoRA 微调带连续动作预测头的 OpenVLA 策略，在 LIBERO 仿真任务中验证表现。 | [1.1K](https://skills.sh/orchestra-research/ai-research-skills/fine-tuning-openvla-oft) |
+| [fine-tuning-serving-openpi](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/openpi/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 微调并部署 OpenPI 的 π0 系列策略，核对观测数据的归一化和推理服务输出的动作。 | [1.1K](https://skills.sh/orchestra-research/ai-research-skills/fine-tuning-serving-openpi) |
+| [evaluating-cosmos-policy](https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/18-multimodal/cosmos-policy/SKILL.md) | `Orchestra-Research/AI-Research-SKILLs` | 在 LIBERO 或 RoboCasa 中评估 NVIDIA Cosmos Policy，比较操作任务成功率与推理延迟。 | [1.1K](https://skills.sh/orchestra-research/ai-research-skills/evaluating-cosmos-policy) |
+
+## 可编程设计与空间交互
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [scenario-walkable-room](https://github.com/scenario-labs/skills/blob/main/skills/scenario-walkable-room/SKILL.md) | `scenario-labs/skills` | 用一张室内照片生成可在浏览器漫游的房间，把小物件还原成可交互的模型。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-walkable-room) |
+| [figma-shaders](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-shaders/SKILL.md) | `figma/mcp-server-guide` | 在 Figma 中编写着色器，生成程序化纹理、扭曲或发光效果。 | [1.1K](https://skills.sh/figma/mcp-server-guide/figma-shaders) |
+| [figma-generative-plugins](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generative-plugins/SKILL.md) | `figma/mcp-server-guide` | 把需要反复执行的设计操作做成 Figma 生成式插件，调整参数后重新生成图层。 | [1.1K](https://skills.sh/figma/mcp-server-guide/figma-generative-plugins) |
+| [figma-3d-transforms](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-3d-transforms/SKILL.md) | `figma/mcp-server-guide` | 为图层设置纵深、倾斜和透视，制作等距视图或视差效果。 | [468](https://skills.sh/figma/mcp-server-guide/figma-3d-transforms) |
+| [ue-profile-gpu](https://github.com/NVIDIA/skills/blob/main/skills/ue-profile-gpu/SKILL.md) | `NVIDIA/skills` | 分析 Unreal Engine 的单帧 GPU 耗时和性能记录，定位引起掉帧的渲染步骤。 | [12](https://skills.sh/nvidia/skills/ue-profile-gpu) |
+| [ue-run](https://github.com/NVIDIA/skills/blob/main/skills/ue-run/SKILL.md) | `NVIDIA/skills` | 在 Windows 上检查 Unreal Engine 项目、地图和插件，启动并控制引擎会话。 | [3](https://skills.sh/nvidia/skills/ue-run) |
+
+## 多模态创作与质量评估
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [scenario-refine-loop](https://github.com/scenario-labs/skills/blob/main/skills/scenario-refine-loop/SKILL.md) | `scenario-labs/skills` | 按创作要求逐项检查生成结果，决定下一轮是改提示词、局部修补还是切换模型。 | [1.7K](https://skills.sh/scenario-labs/skills/scenario-refine-loop) |
+| [scenario-model-comparison](https://github.com/scenario-labs/skills/blob/main/skills/scenario-model-comparison/SKILL.md) | `scenario-labs/skills` | 固定提示词和输入素材，对比多个生成模型的画面质量、耗时与费用。 | [1.3K](https://skills.sh/scenario-labs/skills/scenario-model-comparison) |
+| [scenario-seedance-drafts](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-drafts/SKILL.md) | `scenario-labs/skills` | 先用 Seedance 生成多版 480p 镜头预览，选定构图与运动方式后再制作高清版本。 | [1.2K](https://skills.sh/scenario-labs/skills/scenario-seedance-drafts) |
+| [scenario-happywan-films](https://github.com/scenario-labs/skills/blob/main/skills/scenario-happywan-films/SKILL.md) | `scenario-labs/skills` | 给 HappyWan 准备带时间码的分镜、角色参考与音频，组织连续镜头和节奏。 | [84](https://skills.sh/scenario-labs/skills/scenario-happywan-films) |
+| [scenario-after-effects-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md) | `scenario-labs/skills` | 通过脚本检查 After Effects 工程，按需调用合成、动画和渲染相关工具。 | [62](https://skills.sh/scenario-labs/skills/scenario-after-effects-expert) |
+| [scenario-after-effects-tracking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md) | `scenario-labs/skills` | 跟踪镜头中的目标，修正漂移，让替换画面或叠加素材跟随原镜头运动。 | [59](https://skills.sh/scenario-labs/skills/scenario-after-effects-tracking) |
+| [scenario-after-effects-typography](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md) | `scenario-labs/skills` | 用 After Effects 的文字动画器和范围选择器制作与旁白同步的动态字幕。 | [59](https://skills.sh/scenario-labs/skills/scenario-after-effects-typography) |
+| [scenario-mangaka](https://github.com/scenario-labs/skills/blob/main/skills/scenario-mangaka/SKILL.md) | `scenario-labs/skills` | 规划漫画的分格、跨页和从右到左的阅读顺序，统一网点和人物风格。 | [27](https://skills.sh/scenario-labs/skills/scenario-mangaka) |
+
+## 实时语音与视频理解
+
+| Skill | 来源 | 简介 | 安装量 |
+| --- | --- | --- | ---: |
+| [realtime](https://github.com/elevenlabs/skills/blob/main/realtime/SKILL.md) | `elevenlabs/skills` | 为 ElevenLabs 对话智能体选择低延迟语音模型，配置实时会话并排查语音切换问题。 | [8.1K](https://skills.sh/elevenlabs/skills/realtime) |
+| [vss-summarize-video](https://github.com/NVIDIA/skills/blob/main/skills/vss-summarize-video/SKILL.md) | `NVIDIA/skills` | 用 NVIDIA VSS 分析录播视频，经人工确认后生成内容摘要。 | [2.0K](https://skills.sh/nvidia/skills/vss-summarize-video) |
+| [vss-ask-video](https://github.com/NVIDIA/skills/blob/main/skills/vss-ask-video/SKILL.md) | `NVIDIA/skills` | 针对已分析的视频继续追问，结合存储的分析结果回到相关时间段核对。 | [1.9K](https://skills.sh/nvidia/skills/vss-ask-video) |
